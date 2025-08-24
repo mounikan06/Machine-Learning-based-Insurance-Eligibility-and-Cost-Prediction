@@ -1,0 +1,1339 @@
+age,sex,bmi,no_of_dependents,smoker,region,charges,marital_status,pre-existing_conditions,annual_income,employment_type,credit_score,existing_loans,type_of_insurance,insured_years,coverage_requested,past_claims,eligible
+19,female,27.9,0,yes,southwest,16884.924,single,respiratory,149085.02407704853,Self-employed,603,0,Comprehensive,1,High,4,1
+18,male,33.77,0,no,southeast,1725.5523,single,none,22859.33199774298,Salaried,492,0,Basic,8,Low,3,0
+28,male,33.0,0,no,southeast,4449.462,single,none,34900.291394375985,Salaried,501,0,Basic,4,Low,5,0
+33,male,22.705,0,no,northwest,21984.47061,married,none,163135.40568688672,Salaried,843,0,Critical Illness,2,High,0,1
+32,male,28.88,0,no,northwest,3866.8552,married,none,45316.12769072521,Salaried,502,1,Basic,3,Low,0,0
+31,female,25.74,0,no,southeast,3756.6216,married,none,46205.928286690905,Salaried,470,1,Basic,9,Low,0,0
+46,female,33.44,1,no,southeast,8240.5896,married,none,50076.32406347657,Self-employed,587,0,Basic,4,Low,4,0
+37,female,27.74,3,no,northwest,7281.5056,married,none,57789.35282934157,Salaried,621,1,Basic,2,Low,0,1
+37,male,29.83,2,no,northeast,6406.4107,married,none,65015.54869095395,Salaried,614,0,Basic,2,Low,0,1
+60,female,25.84,0,no,northwest,28923.13692,married,none,257488.52451321893,Salaried,829,0,Critical Illness,9,High,4,1
+25,male,26.22,0,no,northeast,2721.3208,single,none,24903.62516330174,Salaried,527,0,Basic,2,Low,1,1
+62,female,26.29,0,yes,southeast,27808.7251,married,respiratory,310363.40326058643,Self-employed,694,0,Critical Illness,10,High,6,1
+23,male,34.4,0,no,southwest,1826.843,single,none,14659.001963548373,Salaried,519,0,Basic,2,Low,2,1
+56,female,39.82,0,no,southeast,11090.7178,married,hypertension,96704.47666599596,Salaried,653,0,Comprehensive,7,Low,2,1
+27,male,42.13,0,yes,southeast,39611.7577,single,hypertension,525064.3802331311,Self-employed,583,0,Critical Illness,10,High,3,0
+19,male,24.6,0,no,southwest,1837.237,single,none,13444.519045695077,Unemployed,597,1,Basic,10,Low,1,0
+52,female,30.78,1,no,northeast,10797.3362,married,none,68491.23730806622,Salaried,623,0,Comprehensive,1,Low,5,1
+23,male,23.845,0,no,northeast,2395.17155,single,none,35360.883708791334,Salaried,482,0,Basic,2,Low,0,1
+56,male,40.3,0,no,southwest,10602.385,married,hypertension,104863.14791278203,Salaried,793,0,Comprehensive,6,Low,5,1
+30,male,35.3,0,yes,southwest,36837.467,married,hypertension,490495.0698660074,Salaried,648,1,Critical Illness,7,High,4,1
+60,female,36.005,0,no,northeast,13228.84695,married,hypertension,175983.3040119658,Unemployed,761,0,Comprehensive,10,Low,4,1
+30,female,32.4,1,no,southwest,4149.736,married,none,23310.461051681075,Salaried,461,1,Basic,2,Low,3,0
+18,male,34.1,0,no,southeast,1137.011,single,none,7733.482939165515,Salaried,568,1,Basic,3,Low,3,0
+34,female,31.92,1,yes,northeast,37701.8768,married,respiratory,453956.54840410675,Salaried,704,0,Critical Illness,8,High,3,1
+37,male,28.025,2,no,northwest,6203.90175,married,none,72697.09350330495,Unemployed,425,1,Basic,8,Low,1,0
+59,female,27.72,3,no,southeast,14001.1338,married,none,176150.98323436436,Salaried,751,0,Comprehensive,2,Low,5,1
+63,female,23.085,0,no,northeast,14451.83515,married,none,123147.17726067916,Salaried,693,0,Comprehensive,4,Low,5,1
+55,female,32.775,2,no,northwest,12268.63225,married,none,105710.9125297401,Self-employed,742,0,Comprehensive,4,Low,4,1
+23,male,17.385,0,no,northwest,2775.19215,single,none,16456.327733608367,Salaried,488,1,Basic,7,Low,0,0
+31,male,36.3,2,yes,southwest,38711.0,married,hypertension,560267.4278493121,Salaried,691,0,Critical Illness,1,High,5,1
+22,male,35.6,0,yes,southwest,35585.576,single,hypertension,272154.6435021007,Self-employed,640,1,Critical Illness,7,High,3,1
+18,female,26.315,0,no,northeast,2198.18985,single,none,21971.885963049892,Self-employed,473,1,Basic,6,Low,1,0
+19,female,28.6,0,no,southwest,4687.797,single,none,39664.57068233588,Salaried,599,1,Basic,6,Low,0,0
+63,male,28.31,0,no,northwest,13770.0979,married,none,141213.14558612107,Salaried,719,0,Comprehensive,4,Low,3,1
+28,male,36.4,0,yes,southwest,51194.55914,single,hypertension,735826.4302935465,Salaried,649,1,Critical Illness,6,High,3,1
+19,male,20.425,0,no,northwest,1625.43375,single,none,20386.730605202945,Salaried,567,1,Basic,8,Low,0,0
+62,female,32.965,3,no,northwest,15612.19335,married,none,99153.01846882046,Salaried,805,0,Comprehensive,3,High,5,1
+26,male,20.8,0,no,southwest,2302.3,single,none,23599.55804871555,Salaried,635,1,Basic,8,Low,0,1
+35,male,36.67,1,yes,northeast,39774.2763,married,hypertension,465702.6968887184,Salaried,547,0,Critical Illness,1,High,6,0
+60,male,39.9,0,yes,southwest,48173.361,married,hypertension,700975.740693188,Salaried,622,0,Critical Illness,5,High,6,1
+24,female,26.6,0,no,northeast,3046.062,single,none,18703.491221978868,Salaried,445,1,Basic,7,Low,0,0
+31,female,36.63,2,no,southeast,4949.7587,married,hypertension,30221.283422753517,Salaried,505,1,Basic,9,Low,2,0
+41,male,21.78,1,no,southeast,6272.4772,married,none,51453.01340457921,Salaried,613,1,Basic,9,Low,1,1
+37,female,30.8,2,no,southeast,6313.759,married,none,50250.70434990706,Salaried,610,0,Basic,1,Low,3,1
+38,male,37.05,1,no,northeast,6079.6715,married,hypertension,34792.84568029144,Salaried,557,1,Basic,7,Low,5,0
+55,male,37.3,0,no,southwest,20630.28351,married,hypertension,226737.31991731617,Self-employed,691,0,Critical Illness,3,High,4,1
+18,female,38.665,0,no,northeast,3393.35635,single,hypertension,49104.75962499081,Salaried,405,1,Basic,10,Low,2,0
+28,female,34.77,0,no,northwest,3556.9223,married,none,46516.267938498044,Salaried,429,1,Basic,6,Low,3,0
+60,female,24.53,0,no,southeast,12629.8967,married,none,125599.42897488942,Salaried,677,0,Comprehensive,3,Low,3,1
+36,male,35.2,1,yes,southeast,38709.176,married,hypertension,389270.2000309126,Salaried,569,0,Critical Illness,6,High,4,0
+18,female,35.625,0,no,northeast,2211.13075,single,hypertension,13369.977532578716,Unemployed,545,0,Basic,3,Low,4,0
+21,female,33.63,0,no,northwest,3579.8287,single,none,21204.32111848982,Self-employed,580,1,Basic,9,Low,5,0
+48,male,28.0,1,yes,southwest,23568.272,married,respiratory,289353.5719760999,Salaried,506,1,Critical Illness,3,High,5,0
+36,male,34.43,0,yes,southeast,37742.5757,married,respiratory,337723.78875589615,Self-employed,644,0,Critical Illness,3,High,4,1
+40,female,28.69,3,no,northwest,8059.6791,married,none,51526.74470470813,Salaried,614,0,Basic,2,Low,0,1
+58,male,36.955,2,yes,northwest,47496.49445,married,hypertension,475141.5560148447,Salaried,607,0,Critical Illness,3,High,6,1
+58,female,31.825,2,no,northeast,13607.36875,married,none,166326.61782185815,Self-employed,676,0,Comprehensive,10,Low,4,1
+18,male,31.68,0,yes,southeast,34303.1672,single,respiratory,433163.4411937895,Salaried,538,0,Critical Illness,2,High,3,0
+53,female,22.88,1,yes,southeast,23244.7902,married,respiratory,160497.61019834562,Salaried,702,1,Critical Illness,7,High,4,1
+34,female,37.335,2,no,northwest,5989.52365,married,hypertension,70643.38598846293,Salaried,639,1,Basic,2,Low,2,1
+43,male,27.36,3,no,northeast,8606.2174,married,none,89780.87116240516,Salaried,442,0,Basic,6,Low,0,1
+25,male,33.66,0,no,southeast,4504.6624,single,none,67149.15461454983,Self-employed,543,0,Basic,9,Low,2,1
+64,male,24.7,1,no,northwest,30166.61817,married,none,256476.24715184828,Salaried,810,0,Critical Illness,4,High,3,1
+28,female,25.935,1,no,northwest,4133.64165,married,none,48015.32338716165,Salaried,638,1,Basic,3,Low,0,1
+20,female,22.42,0,yes,northwest,14711.7438,single,respiratory,125887.4449654925,Salaried,527,0,Comprehensive,1,Low,4,0
+19,female,28.9,0,no,southwest,1743.214,single,none,15630.980877946868,Salaried,568,0,Basic,1,Low,0,1
+61,female,39.1,2,no,southwest,14235.072,married,hypertension,174274.0930059078,Salaried,725,0,Comprehensive,9,Low,5,1
+40,male,26.315,1,no,northwest,6389.37785,married,none,60964.440533472116,Salaried,447,1,Basic,1,Low,0,0
+40,female,36.19,0,no,southeast,5920.1041,married,hypertension,82481.59557201971,Salaried,415,1,Basic,9,Low,2,0
+28,male,23.98,0,yes,southeast,17663.1442,single,respiratory,180115.72018523444,Salaried,706,0,Comprehensive,1,High,4,1
+27,female,24.75,0,yes,southeast,16577.7795,married,respiratory,102403.9608929043,Unemployed,727,0,Comprehensive,1,High,6,1
+31,male,28.5,5,no,northeast,6799.458,married,none,101714.44801753786,Salaried,849,1,Basic,1,Low,1,1
+53,female,28.1,3,no,southwest,11741.726,married,none,98772.15236567533,Salaried,659,1,Comprehensive,6,Low,5,1
+58,male,32.01,1,no,southeast,11946.6259,married,none,104157.9436815184,Salaried,768,1,Comprehensive,7,Low,2,1
+44,male,27.4,2,no,southwest,7726.854,married,none,51655.971121774135,Salaried,435,1,Basic,2,Low,1,0
+57,male,34.01,0,no,northwest,11356.6609,married,none,107485.9399060347,Salaried,734,1,Comprehensive,4,Low,3,1
+29,female,29.59,1,no,southeast,3947.4131,married,none,31483.54515176935,Salaried,584,1,Basic,6,Low,1,0
+21,male,35.53,0,no,southeast,1532.4697,single,hypertension,16121.218645181249,Salaried,494,0,Basic,1,Low,2,1
+22,female,39.805,0,no,northeast,2755.02095,single,hypertension,13805.37342276896,Unemployed,625,0,Basic,10,Low,5,1
+41,female,32.965,0,no,northwest,6571.02435,married,none,88660.60943580304,Salaried,509,0,Basic,5,Low,3,0
+31,male,26.885,1,no,northeast,4441.21315,married,none,51439.402201968194,Salaried,469,0,Basic,5,Low,1,1
+45,female,38.285,0,no,northeast,7935.29115,married,hypertension,72998.62130047235,Self-employed,578,1,Basic,10,Low,4,0
+22,male,37.62,0,yes,southeast,37165.1638,single,hypertension,438235.22199093446,Salaried,738,0,Critical Illness,2,High,3,1
+48,female,41.23,4,no,northwest,11033.6617,married,hypertension,65131.15006744277,Salaried,621,1,Comprehensive,2,Low,2,1
+37,female,34.8,2,yes,southwest,39836.519,married,respiratory,432310.4629996842,Self-employed,677,1,Critical Illness,10,High,3,1
+45,male,22.895,2,yes,northwest,21098.55405,married,respiratory,250278.4543618892,Salaried,503,0,Critical Illness,4,High,3,0
+57,female,31.16,0,yes,northwest,43578.9394,married,respiratory,559494.3231615329,Unemployed,661,1,Critical Illness,5,High,4,1
+56,female,27.2,0,no,southwest,11073.176,married,none,128641.23619231691,Unemployed,815,1,Comprehensive,2,Low,3,1
+46,female,27.74,0,no,northwest,8026.6666,married,none,92907.77242192287,Self-employed,787,1,Basic,6,Low,3,1
+55,female,26.98,0,no,northwest,11082.5772,married,none,132097.93549674077,Salaried,671,0,Comprehensive,2,Low,4,1
+21,female,39.49,0,no,southeast,2026.9741,single,hypertension,26867.539659175945,Salaried,497,0,Basic,3,Low,4,0
+53,female,24.795,1,no,northwest,10942.13205,married,none,152265.10597801968,Self-employed,765,0,Comprehensive,2,Low,5,1
+59,male,29.83,3,yes,northeast,30184.9367,married,respiratory,449825.17976026,Self-employed,718,0,Critical Illness,2,High,6,1
+35,male,34.77,2,no,northwest,5729.0053,married,none,52442.42011966233,Self-employed,599,1,Basic,3,Low,3,0
+64,female,31.3,2,yes,southwest,47291.055,married,respiratory,445708.2323103784,Salaried,565,1,Critical Illness,9,High,6,0
+28,female,37.62,1,no,southeast,3766.8838,married,hypertension,29708.893683320686,Salaried,526,1,Basic,1,Low,3,0
+54,female,30.8,3,no,southwest,12105.32,married,none,175952.43468633585,Salaried,756,0,Comprehensive,7,Low,5,1
+55,male,38.28,0,no,southeast,10226.2842,married,hypertension,76422.14777490655,Salaried,540,0,Comprehensive,10,Low,5,0
+56,male,19.95,0,yes,northeast,22412.6485,married,respiratory,126961.34889731489,Salaried,576,0,Critical Illness,5,High,6,0
+38,male,19.3,0,yes,southwest,15820.699,married,respiratory,138958.07633938146,Salaried,640,1,Comprehensive,3,High,4,1
+41,female,31.6,0,no,southwest,6186.127,married,none,37234.12390572484,Unemployed,627,0,Basic,3,Low,4,1
+30,male,25.46,0,no,northeast,3645.0894,married,none,49891.35758259013,Salaried,602,0,Basic,2,Low,0,1
+18,female,30.115,0,no,northeast,21344.8467,single,none,205941.91935835237,Salaried,727,0,Critical Illness,4,High,3,1
+61,female,29.92,3,yes,southeast,30942.1918,married,respiratory,294259.390919053,Self-employed,642,0,Critical Illness,4,High,5,1
+34,female,27.5,1,no,southwest,5003.853,married,none,33989.60731479266,Salaried,621,0,Basic,4,Low,0,1
+20,male,28.025,0,yes,northwest,17560.37975,single,respiratory,220431.28062522845,Self-employed,574,0,Comprehensive,7,High,6,0
+19,female,28.4,0,no,southwest,2331.519,single,none,24656.318486954133,Salaried,407,1,Basic,6,Low,1,0
+26,male,30.875,0,no,northwest,3877.30425,single,none,54121.30471203128,Salaried,493,1,Basic,3,Low,4,0
+29,male,27.94,0,no,southeast,2867.1196,single,none,34860.80340459739,Self-employed,565,1,Basic,10,Low,1,0
+63,male,35.09,0,yes,southeast,47055.5321,married,hypertension,496315.3400357055,Salaried,711,0,Critical Illness,5,High,4,1
+54,male,33.63,1,no,northwest,10825.2537,married,none,139521.7639047398,Salaried,685,0,Comprehensive,5,Low,2,1
+55,female,29.7,2,no,southwest,11881.358,married,none,73059.68608503648,Salaried,649,0,Comprehensive,6,Low,5,1
+37,male,30.8,0,no,southwest,4646.759,married,none,39665.405426593876,Salaried,426,1,Basic,1,Low,4,0
+21,female,35.72,0,no,northwest,2404.7338,single,hypertension,22849.67143965287,Salaried,585,0,Basic,4,Low,2,1
+52,male,32.205,3,no,northeast,11488.31695,married,none,114414.7059168311,Salaried,658,0,Comprehensive,9,Low,3,1
+60,male,28.595,0,no,northeast,30259.99556,married,none,427888.84404612734,Salaried,831,1,Critical Illness,7,High,2,1
+58,male,49.06,0,no,southeast,11381.3254,married,hypertension,137009.6350555723,Self-employed,753,1,Comprehensive,5,Low,2,1
+29,female,27.94,1,yes,southeast,19107.7796,married,respiratory,166765.34930967196,Salaried,609,1,Comprehensive,3,High,4,1
+49,female,27.17,0,no,southeast,8601.3293,married,none,79593.6327858218,Salaried,526,0,Basic,7,Low,5,0
+37,female,23.37,2,no,northwest,6686.4313,married,none,91991.28048098997,Salaried,699,0,Basic,3,Low,1,1
+44,male,37.1,2,no,southwest,7740.337,married,hypertension,113667.70376753368,Self-employed,685,0,Basic,9,Low,3,1
+18,male,23.75,0,no,northeast,1705.6245,single,none,19573.71312665746,Salaried,576,1,Basic,5,Low,0,0
+20,female,28.975,0,no,northwest,2257.47525,single,none,22980.43530118068,Salaried,634,0,Basic,4,Low,1,1
+44,male,31.35,1,yes,northeast,39556.4945,married,respiratory,420708.08434688544,Salaried,567,0,Critical Illness,7,High,4,0
+47,female,33.915,3,no,northwest,10115.00885,married,none,135023.79213644474,Salaried,845,0,Comprehensive,10,Low,2,1
+26,female,28.785,0,no,northeast,3385.39915,married,none,25850.170877182463,Unemployed,591,1,Basic,4,Low,0,0
+19,female,28.3,0,yes,southwest,17081.08,single,respiratory,152492.26207131485,Salaried,508,0,Comprehensive,3,High,4,0
+52,female,37.4,0,no,southwest,9634.538,married,hypertension,96653.23261573123,Salaried,782,0,Basic,2,Low,2,1
+32,female,17.765,2,yes,northwest,32734.1863,married,respiratory,268002.17689753126,Unemployed,509,0,Critical Illness,2,High,6,0
+38,male,34.7,2,no,southwest,6082.405,married,none,90686.6837341596,Salaried,411,1,Basic,7,Low,3,0
+59,female,26.505,0,no,northeast,12815.44495,married,none,98688.56495963752,Salaried,724,1,Comprehensive,9,Low,4,1
+61,female,22.04,0,no,northeast,13616.3586,married,none,71455.99430943647,Salaried,411,0,Comprehensive,5,Low,5,0
+53,female,35.9,2,no,southwest,11163.568,married,hypertension,64043.1726251125,Salaried,637,1,Comprehensive,7,Low,4,1
+19,male,25.555,0,no,northwest,1632.56445,single,none,15846.978935717467,Salaried,471,0,Basic,1,Low,1,1
+20,female,28.785,0,no,northeast,2457.21115,single,none,26620.982426472587,Salaried,434,1,Basic,3,Low,0,0
+22,female,28.05,0,no,southeast,2155.6815,single,none,31311.68674295728,Salaried,403,0,Basic,1,Low,1,1
+19,male,34.1,0,no,southwest,1261.442,single,none,12694.388825020322,Salaried,432,1,Basic,2,Low,4,0
+22,male,25.175,0,no,northwest,2045.68525,single,none,14397.197339740424,Salaried,622,1,Basic,2,Low,0,1
+54,female,31.9,3,no,southeast,27322.73386,married,none,306194.95678792597,Salaried,809,0,Critical Illness,2,High,5,1
+22,female,36.0,0,no,southwest,2166.732,single,hypertension,26709.949020192063,Unemployed,568,0,Basic,2,Low,2,1
+34,male,22.42,2,no,northeast,27375.90478,married,none,213514.4899622477,Unemployed,768,1,Critical Illness,10,High,0,1
+26,male,32.49,0,no,northeast,3490.5491,single,none,27035.604985873917,Unemployed,513,0,Basic,5,Low,4,0
+34,male,25.3,2,yes,southeast,18972.495,married,respiratory,125069.19589640712,Salaried,533,0,Comprehensive,9,High,3,0
+29,male,29.735,0,no,northwest,18157.876,single,none,204391.16275709725,Salaried,682,0,Comprehensive,9,High,1,1
+30,male,28.69,3,yes,northwest,20745.9891,married,respiratory,115337.38746318329,Salaried,717,1,Critical Illness,5,High,3,1
+29,female,38.83,3,no,southeast,5138.2567,married,hypertension,55209.426933209295,Self-employed,445,0,Basic,3,Low,3,0
+46,male,30.495,3,yes,northwest,40720.55105,married,respiratory,284987.6233744537,Salaried,653,1,Critical Illness,8,High,3,1
+51,female,37.73,1,no,southeast,9877.6077,married,hypertension,99241.16718955047,Self-employed,701,0,Basic,6,Low,2,1
+53,female,37.43,1,no,northwest,10959.6947,married,hypertension,72331.99045736526,Salaried,430,1,Comprehensive,10,Low,4,0
+19,male,28.4,0,no,southwest,1842.519,single,none,12513.16998141922,Self-employed,417,1,Basic,6,Low,1,0
+35,male,24.13,1,no,northwest,5125.2157,married,none,63482.26360099123,Salaried,565,0,Basic,3,Low,1,1
+48,male,29.7,0,no,southeast,7789.635,married,none,40260.770247548164,Salaried,519,0,Basic,7,Low,2,1
+32,female,37.145,3,no,northeast,6334.34355,married,hypertension,74261.86086043477,Salaried,561,1,Basic,2,Low,5,0
+42,female,23.37,0,yes,northeast,19964.7463,married,respiratory,175375.42028196275,Salaried,599,0,Comprehensive,6,High,6,0
+40,female,25.46,1,no,northeast,7077.1894,married,none,73775.9664846915,Self-employed,588,1,Basic,7,Low,0,0
+44,male,39.52,0,no,northwest,6948.7008,married,hypertension,84348.27303664647,Salaried,634,0,Basic,10,Low,3,1
+48,male,24.42,0,yes,southeast,21223.6758,married,respiratory,285300.46517969016,Self-employed,689,0,Critical Illness,2,High,3,1
+18,male,25.175,0,yes,northeast,15518.18025,single,respiratory,125679.81134204593,Self-employed,712,0,Comprehensive,9,High,6,1
+30,male,35.53,0,yes,southeast,36950.2567,married,hypertension,302323.5850033013,Salaried,744,1,Critical Illness,3,High,5,1
+50,female,27.83,3,no,southeast,19749.38338,married,none,179483.53312507705,Salaried,803,0,Comprehensive,3,High,5,1
+42,female,26.6,0,yes,northwest,21348.706,married,respiratory,182224.29546100643,Salaried,636,0,Critical Illness,9,High,4,1
+18,female,36.85,0,yes,southeast,36149.4835,single,hypertension,349616.21583272866,Salaried,607,0,Critical Illness,4,High,4,1
+54,male,39.6,1,no,southwest,10450.552,married,hypertension,113691.9487681072,Self-employed,660,0,Comprehensive,4,Low,4,1
+32,female,29.8,2,no,southwest,5152.134,married,none,71703.42349654029,Salaried,627,1,Basic,3,Low,1,1
+37,male,29.64,0,no,northwest,5028.1466,married,none,37322.762591206614,Unemployed,408,1,Basic,8,Low,0,0
+47,male,28.215,4,no,northeast,10407.08585,married,none,102841.93936291446,Salaried,738,0,Comprehensive,10,Low,2,1
+20,female,37.0,0,no,southwest,4830.63,single,hypertension,27195.072651238126,Salaried,542,1,Basic,3,Low,3,0
+32,female,33.155,3,no,northwest,6128.79745,married,none,75122.43051999909,Salaried,565,1,Basic,1,Low,2,0
+19,female,31.825,0,no,northwest,2719.27975,single,none,31090.907024778186,Salaried,546,0,Basic,7,Low,4,0
+27,male,18.905,0,no,northeast,4827.90495,single,none,24293.478779844354,Self-employed,462,0,Basic,3,Low,1,1
+63,male,41.47,0,no,southeast,13405.3903,married,hypertension,198229.56117871607,Salaried,763,0,Comprehensive,4,Low,4,1
+49,male,30.3,0,no,southwest,8116.68,married,none,49824.2991967514,Salaried,535,0,Basic,2,Low,2,1
+18,male,15.96,0,no,northeast,1694.7964,single,none,9831.758075395264,Salaried,474,1,Basic,1,Low,1,0
+35,female,34.8,1,no,southwest,5246.047,married,none,37533.9771946696,Salaried,525,1,Basic,2,Low,3,0
+24,female,33.345,0,no,northwest,2855.43755,single,none,25642.538172618162,Salaried,539,1,Basic,3,Low,3,0
+63,female,37.7,0,yes,southwest,48824.45,married,hypertension,615448.3784694108,Salaried,638,0,Critical Illness,6,High,6,1
+38,male,27.835,2,no,northwest,6455.86265,married,none,78337.87301990879,Salaried,418,0,Basic,4,Low,1,1
+54,male,29.2,1,no,southwest,10436.096,married,none,109454.05196841079,Salaried,837,0,Comprehensive,1,Low,2,1
+46,female,28.9,2,no,southwest,8823.279,married,none,91742.76233161455,Salaried,583,1,Basic,5,Low,3,0
+41,female,33.155,3,no,northeast,8538.28845,married,none,87810.60508199087,Salaried,627,0,Basic,6,Low,5,1
+58,male,28.595,0,no,northwest,11735.87905,married,none,138695.86708823816,Salaried,723,1,Comprehensive,3,Low,3,1
+18,female,38.28,0,no,southeast,1631.8212,single,hypertension,15852.720716975631,Salaried,616,1,Basic,2,Low,5,1
+22,male,19.95,0,no,northeast,4005.4225,single,none,29205.14978979722,Salaried,557,0,Basic,9,Low,1,1
+44,female,26.41,0,no,northwest,7419.4779,married,none,95720.08956212952,Salaried,727,0,Basic,1,Low,0,1
+44,male,30.69,2,no,southeast,7731.4271,married,none,62450.39272295521,Unemployed,533,0,Basic,1,Low,3,0
+36,male,41.895,3,yes,northeast,43753.33705,married,hypertension,406668.3847706876,Unemployed,712,0,Critical Illness,1,High,4,1
+26,female,29.92,2,no,southeast,3981.9768,married,none,48347.99866764836,Salaried,402,0,Basic,7,Low,1,1
+30,female,30.9,3,no,southwest,5325.651,married,none,66848.73405735583,Unemployed,525,0,Basic,3,Low,5,0
+41,female,32.2,1,no,southwest,6775.961,married,none,93467.06782775302,Salaried,844,1,Basic,9,Low,5,1
+29,female,32.11,2,no,northwest,4922.9159,married,none,72961.27962826894,Salaried,548,1,Basic,8,Low,3,0
+61,male,31.57,0,no,southeast,12557.6053,married,none,109784.49918771713,Self-employed,822,0,Comprehensive,8,Low,3,1
+36,female,26.2,0,no,southwest,4883.866,married,none,54664.6387278569,Salaried,560,0,Basic,9,Low,0,1
+25,male,25.74,0,no,southeast,2137.6536,single,none,15189.728040893864,Self-employed,618,1,Basic,6,Low,0,1
+56,female,26.6,1,no,northwest,12044.342,married,none,92042.98420300467,Salaried,688,1,Comprehensive,2,Low,2,1
+18,male,34.43,0,no,southeast,1137.4697,single,none,10653.505565559159,Salaried,411,0,Basic,3,Low,3,0
+19,male,30.59,0,no,northwest,1639.5631,single,none,15067.800320335222,Salaried,410,0,Basic,5,Low,5,0
+39,female,32.8,0,no,southwest,5649.715,married,none,75091.56020700149,Self-employed,580,1,Basic,6,Low,4,0
+45,female,28.6,2,no,southeast,8516.829,married,none,102996.12877630924,Salaried,673,1,Basic,4,Low,3,1
+51,female,18.05,0,no,northwest,9644.2525,married,none,86608.64315212304,Salaried,511,1,Basic,7,Low,3,0
+64,female,39.33,0,no,northeast,14901.5167,married,hypertension,195736.7643295626,Salaried,779,1,Comprehensive,2,Low,4,1
+19,female,32.11,0,no,northwest,2130.6759,single,none,14137.929270230046,Unemployed,409,1,Basic,4,Low,5,0
+48,female,32.23,1,no,southeast,8871.1517,married,none,100245.07265261501,Self-employed,773,0,Basic,3,Low,5,1
+60,female,24.035,0,no,northwest,13012.20865,married,none,110956.94794105897,Salaried,784,1,Comprehensive,5,Low,4,1
+27,female,36.08,0,yes,southeast,37133.8982,married,hypertension,492496.7326332644,Salaried,565,0,Critical Illness,4,High,5,0
+46,male,22.3,0,no,southwest,7147.105,married,none,59944.76779148534,Salaried,477,1,Basic,10,Low,2,0
+28,female,28.88,1,no,northeast,4337.7352,married,none,61869.767818791035,Unemployed,639,0,Basic,5,Low,1,1
+59,male,26.4,0,no,southeast,11743.299,married,none,149970.629885685,Salaried,734,0,Comprehensive,7,Low,2,1
+35,male,27.74,2,yes,northeast,20984.0936,married,respiratory,227952.83707100412,Salaried,741,0,Critical Illness,4,High,6,1
+63,female,31.8,0,no,southwest,13880.949,married,none,78806.71412861045,Salaried,490,1,Comprehensive,4,Low,4,0
+40,male,41.23,1,no,northeast,6610.1097,married,hypertension,86548.26120958591,Salaried,642,0,Basic,2,Low,5,1
+20,male,33.0,0,no,southwest,1980.07,single,none,26727.995749507045,Salaried,507,0,Basic,3,Low,5,0
+40,male,30.875,4,no,northwest,8162.71625,married,none,63136.126280955774,Self-employed,440,0,Basic,4,Low,2,1
+24,male,28.5,0,no,northwest,3537.703,single,none,43847.08827085473,Salaried,428,1,Basic,2,Low,0,0
+34,female,26.73,1,no,southeast,5002.7827,married,none,26111.11071656269,Salaried,411,0,Basic,4,Low,1,1
+45,female,30.9,2,no,southwest,8520.026,married,none,71864.89428751878,Self-employed,483,1,Basic,7,Low,2,0
+41,female,37.1,2,no,southwest,7371.772,married,hypertension,55971.00963246862,Self-employed,455,1,Basic,9,Low,4,0
+53,female,26.6,0,no,northwest,10355.641,married,none,91924.27031947701,Self-employed,614,1,Comprehensive,1,Low,5,1
+27,male,23.1,0,no,southeast,2483.736,single,none,26355.06715790029,Salaried,623,1,Basic,8,Low,1,1
+26,female,29.92,1,no,southeast,3392.9768,married,none,32575.973082999324,Salaried,640,1,Basic,2,Low,1,1
+24,female,23.21,0,no,southeast,25081.76784,single,none,312506.09650375665,Salaried,662,1,Critical Illness,6,High,1,1
+34,female,33.7,1,no,southwest,5012.471,married,none,71470.60104471834,Self-employed,629,1,Basic,1,Low,3,1
+53,female,33.25,0,no,northeast,10564.8845,married,none,124560.58269188697,Unemployed,667,0,Comprehensive,9,Low,5,1
+32,male,30.8,3,no,southwest,5253.524,married,none,70443.43033623291,Salaried,606,1,Basic,3,Low,4,1
+19,male,34.8,0,yes,southwest,34779.615,single,respiratory,401395.00224611326,Salaried,520,1,Critical Illness,5,High,5,0
+42,male,24.64,0,yes,southeast,19515.5416,married,respiratory,154158.28858819214,Salaried,548,1,Comprehensive,4,High,5,0
+55,male,33.88,3,no,southeast,11987.1682,married,none,115634.55540428178,Salaried,725,0,Comprehensive,9,Low,5,1
+28,male,38.06,0,no,southeast,2689.4954,single,hypertension,24790.044898461187,Salaried,462,1,Basic,2,Low,5,0
+58,female,41.91,0,no,southeast,24227.33724,married,hypertension,319439.12061363755,Salaried,796,1,Critical Illness,4,High,3,1
+41,female,31.635,1,no,northeast,7358.17565,married,none,45012.63352014682,Salaried,647,1,Basic,4,Low,2,1
+47,male,25.46,2,no,northeast,9225.2564,married,none,101732.63963101547,Salaried,714,0,Basic,1,Low,3,1
+42,female,36.195,1,no,northwest,7443.64305,married,hypertension,76382.38440066429,Salaried,419,1,Basic,7,Low,4,0
+59,female,27.83,3,no,southeast,14001.2867,married,none,119460.49423554348,Unemployed,833,0,Comprehensive,4,Low,3,1
+19,female,17.8,0,no,southwest,1727.785,single,none,17344.872372586688,Salaried,545,1,Basic,1,Low,1,0
+59,male,27.5,1,no,southwest,12333.828,married,none,167244.72164469835,Salaried,799,0,Comprehensive,4,Low,3,1
+39,male,24.51,2,no,northwest,6710.1919,married,none,100194.12430138332,Salaried,651,0,Basic,2,Low,0,1
+40,female,22.22,2,yes,southeast,19444.2658,married,respiratory,285645.69843105803,Self-employed,610,0,Comprehensive,6,High,5,1
+18,female,26.73,0,no,southeast,1615.7667,single,none,14758.925106029657,Salaried,414,1,Basic,9,Low,0,0
+31,male,38.39,2,no,southeast,4463.2051,married,hypertension,66569.13112331621,Salaried,466,0,Basic,2,Low,3,0
+19,male,29.07,0,yes,northwest,17352.6803,single,respiratory,242741.43845410776,Self-employed,508,0,Comprehensive,1,High,4,0
+44,male,38.06,1,no,southeast,7152.6714,married,hypertension,46217.116711593575,Salaried,500,1,Basic,8,Low,5,0
+23,female,36.67,0,yes,northeast,38511.6283,single,hypertension,314429.3196579656,Salaried,560,1,Critical Illness,3,High,5,0
+33,female,22.135,1,no,northeast,5354.07465,married,none,46197.110073355325,Salaried,556,0,Basic,5,Low,1,1
+55,female,26.8,1,no,southwest,35160.13457,married,none,409609.2237369468,Salaried,686,1,Critical Illness,4,High,3,1
+40,male,35.3,3,no,southwest,7196.867,married,hypertension,70826.42874223103,Unemployed,630,1,Basic,2,Low,4,1
+63,female,27.74,0,yes,northeast,29523.1656,married,respiratory,156732.58448782002,Self-employed,740,0,Critical Illness,3,High,6,1
+54,male,30.02,0,no,northwest,24476.47851,married,none,234068.70569112303,Salaried,650,1,Critical Illness,6,High,2,1
+60,female,38.06,0,no,southeast,12648.7034,married,hypertension,113483.09889709804,Salaried,713,1,Comprehensive,2,Low,2,1
+24,male,35.86,0,no,southeast,1986.9334,single,hypertension,29187.114055046397,Salaried,544,0,Basic,1,Low,5,0
+19,male,20.9,0,no,southwest,1832.094,single,none,19282.70922294563,Self-employed,508,1,Basic,3,Low,1,0
+29,male,28.975,0,no,northeast,4040.55825,single,none,21357.967202945496,Salaried,407,1,Basic,9,Low,0,0
+18,male,17.29,0,yes,northeast,12829.4551,single,respiratory,143976.68247966474,Self-employed,667,0,Comprehensive,6,Low,5,1
+63,female,32.2,2,yes,southwest,47305.305,married,respiratory,530196.0725513214,Salaried,568,0,Critical Illness,9,High,4,0
+54,male,34.21,2,yes,southeast,44260.7499,married,respiratory,466907.7542768945,Salaried,732,0,Critical Illness,5,High,6,1
+27,male,30.3,0,no,southwest,4260.744,single,none,39054.91738161341,Self-employed,564,1,Basic,1,Low,2,0
+50,male,31.825,0,yes,northeast,41097.16175,married,respiratory,464469.93630366866,Salaried,696,0,Critical Illness,3,High,5,1
+55,female,25.365,3,no,northeast,13047.33235,married,none,195599.0731624582,Salaried,743,0,Comprehensive,4,Low,5,1
+56,male,33.63,0,yes,northwest,43921.1837,married,respiratory,377914.2143739828,Self-employed,708,0,Critical Illness,2,High,5,1
+38,female,40.15,0,no,southeast,5400.9805,married,hypertension,69989.74027833474,Salaried,403,1,Basic,4,Low,5,0
+51,male,24.415,4,no,northwest,11520.09985,married,none,126204.08290161368,Self-employed,798,0,Comprehensive,10,Low,2,1
+19,male,31.92,0,yes,northwest,33750.2918,single,respiratory,449464.1790380554,Salaried,748,1,Critical Illness,4,High,5,1
+58,female,25.2,0,no,southwest,11837.16,married,none,161660.19685954816,Salaried,798,0,Comprehensive,5,Low,4,1
+20,female,26.84,0,yes,southeast,17085.2676,single,respiratory,250610.03816833693,Salaried,632,1,Comprehensive,1,High,4,1
+52,male,24.32,3,yes,northeast,24869.8368,married,respiratory,137849.1093825224,Salaried,517,0,Critical Illness,9,High,5,0
+19,male,36.955,0,yes,northwest,36219.40545,single,hypertension,188271.69287940857,Salaried,654,0,Critical Illness,4,High,6,1
+53,female,38.06,3,no,southeast,20462.99766,married,hypertension,173423.52392767763,Salaried,675,0,Critical Illness,8,High,2,1
+46,male,42.35,3,yes,southeast,46151.1245,married,hypertension,594167.828647319,Salaried,556,1,Critical Illness,9,High,6,0
+40,male,19.8,1,yes,southeast,17179.522,married,respiratory,155668.0356194456,Salaried,744,0,Comprehensive,7,High,3,1
+59,female,32.395,3,no,northeast,14590.63205,married,none,158912.81326295665,Unemployed,661,1,Comprehensive,6,Low,5,1
+45,male,30.2,1,no,southwest,7441.053,married,none,40540.371627523724,Salaried,522,1,Basic,3,Low,3,0
+49,male,25.84,1,no,northeast,9282.4806,married,none,97728.71349737621,Self-employed,673,1,Basic,6,Low,4,1
+18,male,29.37,0,no,southeast,1719.4363,single,none,21868.76631186822,Self-employed,405,1,Basic,7,Low,0,0
+50,male,34.2,2,yes,southwest,42856.838,married,respiratory,615432.7940410665,Unemployed,722,0,Critical Illness,10,High,4,1
+41,male,37.05,2,no,northwest,7265.7025,married,hypertension,101143.69415981344,Self-employed,771,1,Basic,3,Low,5,1
+50,male,27.455,1,no,northeast,9617.66245,married,none,143497.41904064352,Salaried,799,1,Basic,5,Low,5,1
+25,male,27.55,0,no,northwest,2523.1695,single,none,13012.089212182618,Unemployed,421,1,Basic,3,Low,0,0
+47,female,26.6,2,no,northeast,9715.841,married,none,91244.5492283243,Self-employed,458,1,Basic,2,Low,3,0
+19,male,20.615,0,no,northwest,2803.69785,single,none,23920.903593793795,Unemployed,426,1,Basic,7,Low,0,0
+22,female,24.3,0,no,southwest,2150.469,single,none,26547.13947998467,Salaried,409,1,Basic,4,Low,1,0
+59,male,31.79,2,no,southeast,12928.7911,married,none,80650.40255303051,Salaried,428,1,Comprehensive,2,Low,3,0
+51,female,21.56,1,no,southeast,9855.1314,married,none,116934.81724356866,Salaried,746,0,Basic,4,Low,4,1
+40,female,28.12,1,yes,northeast,22331.5668,married,respiratory,251169.9710898591,Salaried,505,0,Critical Illness,4,High,3,0
+54,male,40.565,3,yes,northeast,48549.17835,married,hypertension,350559.8477033374,Self-employed,718,1,Critical Illness,3,High,6,1
+30,male,27.645,1,no,northeast,4237.12655,married,none,57717.42464387279,Salaried,496,1,Basic,8,Low,1,0
+55,female,32.395,1,no,northeast,11879.10405,married,none,79248.46781400165,Salaried,588,1,Comprehensive,4,Low,4,0
+52,female,31.2,0,no,southwest,9625.92,married,none,74778.75454786923,Salaried,454,0,Basic,5,Low,5,0
+46,male,26.62,1,no,southeast,7742.1098,married,none,100146.68958252984,Salaried,843,0,Basic,5,Low,3,1
+46,female,48.07,2,no,northeast,9432.9253,married,hypertension,81819.80374480037,Self-employed,514,1,Basic,10,Low,2,0
+63,female,26.22,0,no,northwest,14256.1928,married,none,158551.37957156647,Self-employed,707,0,Comprehensive,5,Low,4,1
+59,female,36.765,1,yes,northeast,47896.79135,married,hypertension,609320.8057866156,Unemployed,623,0,Critical Illness,4,High,5,1
+52,male,26.4,3,no,southeast,25992.82104,married,none,226140.01359265123,Salaried,725,1,Critical Illness,9,High,3,1
+28,female,33.4,0,no,southwest,3172.018,married,none,40347.38327448991,Self-employed,528,0,Basic,3,Low,2,1
+29,male,29.64,0,no,northeast,20277.80751,single,none,111143.2850473263,Self-employed,715,1,Critical Illness,9,High,0,1
+25,male,45.54,0,yes,southeast,42112.2356,single,hypertension,334737.7570338665,Salaried,618,0,Critical Illness,1,High,3,1
+22,female,28.82,0,no,southeast,2156.7518,single,none,19842.766035787183,Self-employed,439,1,Basic,1,Low,0,0
+25,male,26.8,0,no,southwest,3906.127,single,none,30013.529198961474,Salaried,453,1,Basic,4,Low,1,0
+18,male,22.99,0,no,northeast,1704.5681,single,none,24331.43754531307,Salaried,646,1,Basic,6,Low,0,1
+19,male,27.7,0,yes,southwest,16297.846,single,respiratory,151273.75458904498,Salaried,718,0,Comprehensive,2,High,4,1
+47,male,25.41,1,yes,southeast,21978.6769,married,respiratory,176632.69725870204,Salaried,713,0,Critical Illness,9,High,3,1
+31,male,34.39,3,yes,northwest,38746.3551,married,respiratory,418820.5212325911,Salaried,586,0,Critical Illness,2,High,3,0
+48,female,28.88,1,no,northwest,9249.4952,married,none,54455.37964761637,Salaried,540,1,Basic,10,Low,2,0
+36,male,27.55,3,no,northeast,6746.7425,married,none,77336.15790751054,Salaried,647,1,Basic,1,Low,0,1
+53,female,22.61,3,yes,northeast,24873.3849,married,respiratory,183708.38736721434,Salaried,561,0,Critical Illness,8,High,5,0
+56,female,37.51,2,no,southeast,12265.5069,married,hypertension,149442.81857758175,Salaried,802,0,Comprehensive,3,Low,5,1
+28,female,33.0,2,no,southeast,4349.462,married,none,56492.14205642754,Self-employed,450,1,Basic,4,Low,4,0
+57,female,38.0,2,no,southwest,12646.207,married,hypertension,98801.21301700146,Unemployed,667,1,Comprehensive,8,Low,5,1
+29,male,33.345,0,no,northwest,19442.3535,single,none,177603.44105428125,Salaried,842,1,Comprehensive,5,High,5,1
+28,female,27.5,2,no,southwest,20177.67113,married,none,249726.0585923863,Salaried,788,1,Critical Illness,7,High,0,1
+30,female,33.33,1,no,southeast,4151.0287,married,none,41393.00353153636,Salaried,572,1,Basic,1,Low,3,0
+58,male,34.865,0,no,northeast,11944.59435,married,none,104711.0879180672,Salaried,821,0,Comprehensive,1,Low,2,1
+41,female,33.06,2,no,northwest,7749.1564,married,none,46750.908767291,Salaried,418,1,Basic,5,Low,4,0
+50,male,26.6,0,no,southwest,8444.474,married,none,126471.82330462498,Self-employed,663,0,Basic,6,Low,5,1
+19,female,24.7,0,no,southwest,1737.376,single,none,24397.571735179114,Self-employed,419,0,Basic,1,Low,0,1
+43,male,35.97,3,yes,southeast,42124.5153,married,hypertension,358263.5929294982,Salaried,542,0,Critical Illness,10,High,6,0
+49,male,35.86,0,no,southeast,8124.4084,married,hypertension,42285.96025049247,Salaried,425,1,Basic,10,Low,2,0
+27,female,31.4,0,yes,southwest,34838.873,married,respiratory,308427.03131803486,Salaried,704,0,Critical Illness,8,High,3,1
+52,male,33.25,0,no,northeast,9722.7695,married,none,88041.33776822174,Salaried,612,1,Basic,8,Low,3,1
+50,male,32.205,0,no,northwest,8835.26495,married,none,108308.3862184491,Salaried,726,1,Basic,9,Low,5,1
+54,male,32.775,0,no,northeast,10435.06525,married,none,149887.24332694712,Self-employed,802,1,Comprehensive,7,Low,3,1
+44,female,27.645,0,no,northwest,7421.19455,married,none,107139.06839884988,Salaried,707,0,Basic,1,Low,1,1
+32,male,37.335,1,no,northeast,4667.60765,married,hypertension,37493.91792328101,Salaried,533,1,Basic,10,Low,3,0
+34,male,25.27,1,no,northwest,4894.7533,married,none,35923.11538299383,Salaried,492,1,Basic,4,Low,1,0
+26,female,29.64,4,no,northeast,24671.66334,married,none,305822.36540032097,Self-employed,742,0,Critical Illness,2,High,1,1
+34,male,30.8,0,yes,southwest,35491.64,married,respiratory,250993.33375827377,Salaried,686,0,Critical Illness,5,High,5,1
+57,male,40.945,0,no,northeast,11566.30055,married,hypertension,117541.2045117484,Salaried,682,0,Comprehensive,7,Low,2,1
+29,male,27.2,0,no,southwest,2866.091,single,none,16775.266247046802,Self-employed,636,1,Basic,1,Low,0,1
+40,male,34.105,1,no,northeast,6600.20595,married,none,37025.29406243823,Self-employed,601,1,Basic,5,Low,2,1
+27,female,23.21,1,no,southeast,3561.8889,married,none,39108.34694970683,Salaried,414,1,Basic,2,Low,1,0
+45,male,36.48,2,yes,northwest,42760.5022,married,hypertension,218193.5702412014,Salaried,631,0,Critical Illness,2,High,3,1
+64,female,33.8,1,yes,southwest,47928.03,married,respiratory,713779.8323325762,Salaried,634,1,Critical Illness,9,High,3,1
+52,male,36.7,0,no,southwest,9144.565,married,hypertension,97294.6969694694,Salaried,754,1,Basic,2,Low,4,1
+61,female,36.385,1,yes,northeast,48517.56315,married,hypertension,252207.1765301608,Salaried,639,0,Critical Illness,1,High,6,1
+52,male,27.36,0,yes,northwest,24393.6224,married,respiratory,200666.15203742264,Salaried,516,0,Critical Illness,7,High,3,0
+61,female,31.16,0,no,northwest,13429.0354,married,none,196554.5280702731,Unemployed,825,0,Comprehensive,3,Low,3,1
+56,female,28.785,0,no,northeast,11658.37915,married,none,61278.387471774135,Unemployed,525,0,Comprehensive,3,Low,3,0
+43,female,35.72,2,no,northeast,19144.57652,married,hypertension,265370.33464417764,Self-employed,723,1,Comprehensive,4,High,3,1
+64,male,34.5,0,no,southwest,13822.803,married,none,107144.49066147531,Unemployed,720,0,Comprehensive,7,Low,2,1
+60,male,25.74,0,no,southeast,12142.5786,married,none,151327.89792268234,Salaried,809,0,Comprehensive,8,Low,3,1
+62,male,27.55,1,no,northwest,13937.6665,married,none,178715.98603113118,Salaried,834,1,Comprehensive,9,Low,3,1
+50,male,32.3,1,yes,northeast,41919.097,married,respiratory,317097.3110237896,Salaried,675,0,Critical Illness,7,High,4,1
+46,female,27.72,1,no,southeast,8232.6388,married,none,112196.15000734349,Self-employed,813,0,Basic,10,Low,4,1
+24,female,27.6,0,no,southwest,18955.22017,single,none,104909.10626793608,Salaried,748,0,Comprehensive,8,High,1,1
+62,male,30.02,0,no,northwest,13352.0998,married,none,150276.1084476619,Self-employed,702,0,Comprehensive,5,Low,4,1
+60,female,27.55,0,no,northeast,13217.0945,married,none,105191.38566560608,Salaried,790,0,Comprehensive,8,Low,3,1
+63,male,36.765,0,no,northeast,13981.85035,married,hypertension,124209.97563520253,Salaried,798,0,Comprehensive,4,Low,5,1
+49,female,41.47,4,no,southeast,10977.2063,married,hypertension,113437.07924118609,Salaried,826,0,Comprehensive,6,Low,5,1
+34,female,29.26,3,no,southeast,6184.2994,married,none,90814.05491100381,Salaried,602,1,Basic,10,Low,1,1
+33,male,35.75,2,no,southeast,4889.9995,married,hypertension,42054.31132286188,Salaried,587,1,Basic,10,Low,3,0
+46,male,33.345,1,no,northeast,8334.45755,married,none,118443.53224088627,Salaried,788,0,Basic,8,Low,3,1
+36,female,29.92,1,no,southeast,5478.0368,married,none,50268.88732547563,Salaried,534,1,Basic,1,Low,1,0
+19,male,27.835,0,no,northwest,1635.73365,single,none,21012.669671476575,Salaried,603,1,Basic,4,Low,0,1
+57,female,23.18,0,no,northwest,11830.6072,married,none,92878.33290713467,Salaried,761,1,Comprehensive,3,Low,2,1
+50,female,25.6,0,no,southwest,8932.084,married,none,130989.2638433846,Salaried,751,1,Basic,1,Low,2,1
+30,female,27.7,0,no,southwest,3554.203,married,none,26812.92888891378,Unemployed,599,1,Basic,10,Low,0,0
+33,male,35.245,0,no,northeast,12404.8791,married,hypertension,80142.39090041353,Self-employed,624,1,Comprehensive,2,Low,4,1
+18,female,38.28,0,no,southeast,14133.03775,single,hypertension,120721.56677087155,Salaried,825,0,Comprehensive,2,Low,3,1
+46,male,27.6,0,no,southwest,24603.04837,married,none,129549.33042872307,Salaried,748,0,Critical Illness,4,High,4,1
+46,male,43.89,3,no,southeast,8944.1151,married,hypertension,84700.51060902057,Unemployed,497,1,Basic,7,Low,5,0
+47,male,29.83,3,no,northwest,9620.3307,married,none,123676.76840744515,Salaried,718,0,Basic,1,Low,4,1
+23,male,41.91,0,no,southeast,1837.2819,single,hypertension,24982.024344465066,Salaried,636,1,Basic,3,Low,4,1
+18,female,20.79,0,no,southeast,1607.5101,single,none,18257.28988021384,Salaried,524,1,Basic,8,Low,0,0
+48,female,32.3,2,no,northeast,10043.249,married,none,80444.88972852142,Unemployed,465,1,Comprehensive,1,Low,2,0
+35,male,30.5,1,no,southwest,4751.07,married,none,36213.466964951054,Salaried,562,0,Basic,4,Low,4,0
+19,female,21.7,0,yes,southwest,13844.506,single,respiratory,203917.54752123612,Salaried,658,0,Comprehensive,6,Low,5,1
+21,female,26.4,0,no,southwest,2597.779,single,none,24269.345420726582,Salaried,595,1,Basic,6,Low,0,0
+21,female,21.89,0,no,southeast,3180.5101,single,none,40386.0529790894,Salaried,534,1,Basic,7,Low,0,0
+49,female,30.78,1,no,northeast,9778.3472,married,none,86438.84880725708,Salaried,508,1,Basic,2,Low,5,0
+56,female,32.3,3,no,northeast,13430.265,married,none,114849.21800171962,Unemployed,783,1,Comprehensive,7,Low,2,1
+42,female,24.985,2,no,northwest,8017.06115,married,none,107538.23200496883,Salaried,704,0,Basic,4,Low,1,1
+44,male,32.015,2,no,northwest,8116.26885,married,none,69354.65216504522,Salaried,576,1,Basic,4,Low,5,0
+18,male,30.4,0,no,northeast,3481.868,single,none,42414.806171678516,Salaried,441,1,Basic,2,Low,2,0
+61,female,21.09,0,no,northwest,13415.0381,married,none,178004.33634172034,Salaried,704,0,Comprehensive,2,Low,5,1
+57,female,22.23,0,no,northeast,12029.2867,married,none,168080.99412066626,Salaried,803,1,Comprehensive,9,Low,5,1
+42,female,33.155,1,no,northeast,7639.41745,married,none,88828.74831511405,Salaried,637,0,Basic,7,Low,5,1
+26,male,32.9,0,yes,southwest,36085.219,single,respiratory,276463.03243207047,Self-employed,533,0,Critical Illness,5,High,4,0
+20,male,33.33,0,no,southeast,1391.5287,single,none,9034.0401028622,Salaried,564,0,Basic,2,Low,5,0
+23,female,28.31,0,yes,northwest,18033.9679,single,respiratory,159933.47155586598,Self-employed,519,0,Comprehensive,4,High,6,0
+39,female,24.89,3,yes,northeast,21659.9301,married,respiratory,243564.7968763079,Salaried,646,0,Critical Illness,6,High,6,1
+24,male,40.15,0,yes,southeast,38126.2465,single,hypertension,336913.7570111412,Salaried,634,0,Critical Illness,1,High,5,1
+64,female,30.115,3,no,northwest,16455.70785,married,none,97266.94247461284,Salaried,666,1,Comprehensive,5,High,5,1
+62,male,31.46,1,no,southeast,27000.98473,married,none,267695.2367121898,Salaried,780,0,Critical Illness,3,High,5,1
+27,female,17.955,2,yes,northeast,15006.57945,married,respiratory,118778.95521233555,Salaried,634,0,Comprehensive,1,High,4,1
+55,male,30.685,0,yes,northeast,42303.69215,married,respiratory,420610.7511290774,Self-employed,524,0,Critical Illness,6,High,5,0
+55,male,33.0,0,no,southeast,20781.48892,married,none,128471.70207847348,Self-employed,750,1,Critical Illness,7,High,4,1
+35,female,43.34,2,no,southeast,5846.9176,married,hypertension,68319.69446732558,Salaried,485,1,Basic,10,Low,3,0
+44,male,22.135,2,no,northeast,8302.53565,married,none,88551.96490108439,Salaried,452,0,Basic,5,Low,1,1
+19,male,34.4,0,no,southwest,1261.859,single,none,14893.606040795148,Salaried,495,1,Basic,1,Low,3,0
+58,female,39.05,0,no,southeast,11856.4115,married,hypertension,89096.38933441998,Self-employed,401,1,Comprehensive,2,Low,4,0
+50,male,25.365,2,no,northwest,30284.64294,married,none,419583.9370378596,Unemployed,687,0,Critical Illness,3,High,4,1
+26,female,22.61,0,no,northwest,3176.8159,married,none,28676.848857345303,Salaried,529,1,Basic,6,Low,1,0
+24,female,30.21,0,no,northwest,4618.0799,single,none,45515.81043632557,Self-employed,482,1,Basic,6,Low,2,0
+48,male,35.625,4,no,northeast,10736.87075,married,hypertension,112490.05933631856,Salaried,769,0,Comprehensive,6,Low,3,1
+19,female,37.43,0,no,northwest,2138.0707,single,hypertension,14125.051899465901,Salaried,570,1,Basic,6,Low,3,0
+48,male,31.445,1,no,northeast,8964.06055,married,none,85858.3599123937,Self-employed,640,0,Basic,7,Low,2,1
+49,male,31.35,1,no,northeast,9290.1395,married,none,89426.94069702343,Salaried,400,1,Basic,8,Low,4,0
+46,female,32.3,2,no,northeast,9411.005,married,none,85031.97692073366,Salaried,416,1,Basic,8,Low,3,0
+46,male,19.855,0,no,northwest,7526.70645,married,none,49144.572183831515,Salaried,428,1,Basic,4,Low,5,0
+43,female,34.4,3,no,southwest,8522.003,married,none,91440.33708418345,Salaried,574,1,Basic,6,Low,5,0
+21,male,31.02,0,no,southeast,16586.49771,single,none,135900.7844534367,Salaried,753,0,Comprehensive,7,High,2,1
+64,male,25.6,2,no,southwest,14988.432,married,none,105147.2181217169,Salaried,720,1,Comprehensive,7,Low,3,1
+18,female,38.17,0,no,southeast,1631.6683,single,hypertension,14015.93729286106,Self-employed,623,1,Basic,7,Low,3,1
+51,female,20.6,0,no,southwest,9264.797,married,none,95930.87136121195,Unemployed,775,0,Basic,10,Low,4,1
+47,male,47.52,1,no,southeast,8083.9198,married,hypertension,68952.62417807721,Salaried,541,1,Basic,4,Low,2,0
+64,female,32.965,0,no,northwest,14692.66935,married,none,146663.84776800653,Salaried,681,0,Comprehensive,4,Low,2,1
+49,male,32.3,3,no,northwest,10269.46,married,none,101710.30783570945,Unemployed,688,0,Comprehensive,8,Low,4,1
+31,male,20.4,0,no,southwest,3260.199,married,none,43314.45035995687,Salaried,535,0,Basic,3,Low,1,1
+52,female,38.38,2,no,northeast,11396.9002,married,hypertension,165322.29356220842,Salaried,668,0,Comprehensive,7,Low,4,1
+33,female,24.31,0,no,southeast,4185.0979,married,none,38449.73501846497,Salaried,422,1,Basic,8,Low,1,0
+47,female,23.6,1,no,southwest,8539.671,married,none,94593.35712349851,Salaried,795,0,Basic,1,Low,3,1
+38,male,21.12,3,no,southeast,6652.5288,married,none,65938.24776051537,Salaried,477,1,Basic,4,Low,1,0
+32,male,30.03,1,no,southeast,4074.4537,married,none,48637.78267896147,Salaried,586,1,Basic,4,Low,4,0
+19,male,17.48,0,no,northwest,1621.3402,single,none,16584.539242217506,Salaried,569,1,Basic,2,Low,1,0
+44,female,20.235,1,yes,northeast,19594.80965,married,respiratory,193334.10805710882,Salaried,520,1,Comprehensive,1,High,5,0
+26,female,17.195,2,yes,northeast,14455.64405,married,respiratory,137963.52571942713,Unemployed,719,0,Comprehensive,9,Low,5,1
+25,male,23.9,0,no,southwest,5080.096,single,none,26088.67952940915,Salaried,592,1,Basic,5,Low,1,0
+19,female,35.15,0,no,northwest,2134.9015,single,hypertension,21219.92172773606,Salaried,549,0,Basic,1,Low,2,1
+43,female,35.64,1,no,southeast,7345.7266,married,hypertension,42357.84353975016,Salaried,556,1,Basic,6,Low,3,0
+52,male,34.1,0,no,southeast,9140.951,married,none,57305.1774019462,Salaried,598,1,Basic,9,Low,4,0
+36,female,22.6,2,yes,southwest,18608.262,married,respiratory,197354.13654051998,Self-employed,712,0,Comprehensive,1,High,6,1
+64,male,39.16,1,no,southeast,14418.2804,married,hypertension,128327.07360741352,Salaried,732,1,Comprehensive,9,Low,3,1
+63,female,26.98,0,yes,northwest,28950.4692,married,respiratory,378783.24801214505,Self-employed,538,0,Critical Illness,3,High,3,0
+64,male,33.88,0,yes,southeast,46889.2612,married,respiratory,534450.239933662,Salaried,503,0,Critical Illness,3,High,3,0
+61,male,35.86,0,yes,southeast,46599.1084,married,hypertension,365180.44023383845,Salaried,726,0,Critical Illness,9,High,3,1
+40,male,32.775,1,yes,northeast,39125.33225,married,respiratory,211304.1698594373,Salaried,543,0,Critical Illness,8,High,4,0
+25,male,30.59,0,no,northeast,2727.3951,single,none,39585.814068232205,Self-employed,590,0,Basic,7,Low,2,1
+48,male,30.2,2,no,southwest,8968.33,married,none,89557.43389869125,Salaried,531,1,Basic,3,Low,5,0
+45,male,24.31,5,no,southeast,9788.8659,married,none,141639.35254465137,Salaried,745,0,Basic,7,Low,3,1
+38,female,27.265,1,no,northeast,6555.07035,married,none,65502.36075639753,Salaried,436,1,Basic,1,Low,1,0
+18,female,29.165,0,no,northeast,7323.734819,single,none,87185.66214948852,Salaried,508,1,Basic,2,Low,0,0
+21,female,16.815,0,no,northeast,3167.45585,single,none,27122.835795050927,Unemployed,457,1,Basic,5,Low,0,0
+27,female,30.4,3,no,northwest,18804.7524,married,none,263469.3324483694,Salaried,690,1,Comprehensive,1,High,2,1
+19,male,33.1,0,no,southwest,23082.95533,single,none,281179.2026275495,Salaried,782,0,Critical Illness,2,High,3,1
+29,female,20.235,2,no,northwest,4906.40965,married,none,35103.32708186076,Salaried,474,1,Basic,2,Low,1,0
+42,male,26.9,0,no,southwest,5969.723,married,none,55491.53612329163,Self-employed,596,1,Basic,7,Low,1,0
+60,female,30.5,0,no,southwest,12638.195,married,none,134491.48795564473,Unemployed,820,0,Comprehensive,1,Low,4,1
+31,male,28.595,1,no,northwest,4243.59005,married,none,60682.18037683449,Unemployed,591,0,Basic,5,Low,0,1
+60,male,33.11,3,no,southeast,13919.8229,married,none,99638.25578210277,Salaried,760,0,Comprehensive,5,Low,5,1
+22,male,31.73,0,no,northeast,2254.7967,single,none,17970.73942918102,Salaried,552,1,Basic,2,Low,4,0
+35,male,28.9,3,no,southwest,5926.846,married,none,38763.8522612536,Salaried,460,1,Basic,3,Low,0,0
+52,female,46.75,5,no,southeast,12592.5345,married,hypertension,154150.7028051098,Salaried,666,1,Comprehensive,10,Low,4,1
+26,male,29.45,0,no,northeast,2897.3235,single,none,29689.80661356592,Salaried,507,1,Basic,1,Low,1,0
+31,female,32.68,1,no,northwest,4738.2682,married,none,41693.50653685097,Unemployed,552,1,Basic,10,Low,3,0
+33,female,33.5,0,yes,southwest,37079.372,married,respiratory,195781.62746315845,Unemployed,560,0,Critical Illness,1,High,4,0
+18,male,43.01,0,no,southeast,1149.3959,single,hypertension,6773.15722458569,Salaried,441,1,Basic,1,Low,4,0
+59,female,36.52,1,no,southeast,28287.89766,married,hypertension,228479.6103969083,Self-employed,826,0,Critical Illness,2,High,3,1
+56,male,26.695,1,yes,northwest,26109.32905,married,respiratory,356044.5737488685,Salaried,614,1,Critical Illness,2,High,5,1
+45,female,33.1,0,no,southwest,7345.084,married,none,48513.571256852105,Salaried,428,0,Basic,9,Low,4,0
+60,male,29.64,0,no,northeast,12730.9996,married,none,79490.92828949488,Salaried,490,0,Comprehensive,5,Low,5,0
+56,female,25.65,0,no,northwest,11454.0215,married,none,149785.84774875853,Unemployed,827,0,Comprehensive,6,Low,4,1
+40,female,29.6,0,no,southwest,5910.944,married,none,62399.81856983407,Salaried,540,0,Basic,5,Low,1,1
+35,male,38.6,1,no,southwest,4762.329,married,hypertension,30315.48483006146,Salaried,519,1,Basic,5,Low,2,0
+39,male,29.6,4,no,southwest,7512.267,married,none,92117.26138436719,Unemployed,801,0,Basic,5,Low,1,1
+30,male,24.13,1,no,northwest,4032.2407,married,none,39945.89647725013,Salaried,602,1,Basic,5,Low,1,1
+24,male,23.4,0,no,southwest,1969.614,single,none,13023.227042666933,Salaried,425,0,Basic,3,Low,1,1
+20,male,29.735,0,no,northwest,1769.53165,single,none,13065.348453910465,Salaried,558,1,Basic,5,Low,1,0
+32,male,46.53,2,no,southeast,4686.3887,married,hypertension,23793.77967098279,Salaried,518,1,Basic,1,Low,2,0
+59,male,37.4,0,no,southwest,21797.0004,married,hypertension,309277.5448910509,Self-employed,846,0,Critical Illness,8,High,4,1
+55,female,30.14,2,no,southeast,11881.9696,married,none,92692.82462036233,Unemployed,774,0,Comprehensive,2,Low,5,1
+57,female,30.495,0,no,northwest,11840.77505,married,none,120587.45934817233,Salaried,740,1,Comprehensive,10,Low,5,1
+56,male,39.6,0,no,southwest,10601.412,married,hypertension,94031.02380431537,Salaried,775,1,Comprehensive,1,Low,4,1
+40,female,33.0,3,no,southeast,7682.67,married,none,42227.53522590415,Unemployed,633,0,Basic,8,Low,2,1
+49,female,36.63,3,no,southeast,10381.4787,married,hypertension,87696.00377867665,Salaried,529,1,Comprehensive,9,Low,2,0
+42,male,30.0,0,yes,southwest,22144.032,married,respiratory,263256.1564723669,Self-employed,584,0,Critical Illness,3,High,5,0
+62,female,38.095,2,no,northeast,15230.32405,married,hypertension,146482.12614434015,Salaried,732,1,Comprehensive,2,High,4,1
+56,male,25.935,0,no,northeast,11165.41765,married,none,111665.73142668151,Salaried,656,0,Comprehensive,7,Low,2,1
+19,male,25.175,0,no,northwest,1632.03625,single,none,11307.89434814886,Salaried,493,0,Basic,6,Low,0,1
+30,female,28.38,1,yes,southeast,19521.9682,married,respiratory,227359.59163823814,Salaried,516,0,Comprehensive,9,High,5,0
+60,female,28.7,1,no,southwest,13224.693,married,none,133102.70561785053,Salaried,778,0,Comprehensive,2,Low,4,1
+56,female,33.82,2,no,northwest,12643.3778,married,none,130655.79990062986,Salaried,713,1,Comprehensive,6,Low,3,1
+28,female,24.32,1,no,northeast,23288.9284,married,none,219007.72717155464,Salaried,786,1,Critical Illness,9,High,1,1
+18,female,24.09,0,no,southeast,2201.0971,single,none,15279.08739907896,Salaried,535,1,Basic,1,Low,1,0
+27,male,32.67,0,no,southeast,2497.0383,single,none,34565.51989026527,Self-employed,616,1,Basic,7,Low,4,1
+18,female,30.115,0,no,northeast,2203.47185,single,none,21623.51038519034,Salaried,603,1,Basic,3,Low,5,1
+19,female,29.8,0,no,southwest,1744.465,single,none,23550.05689128997,Salaried,402,1,Basic,7,Low,0,0
+47,female,33.345,0,no,northeast,20878.78443,married,none,257295.11991013293,Self-employed,772,0,Critical Illness,3,High,2,1
+54,male,25.1,3,yes,southwest,25382.297,married,respiratory,296117.4887685259,Salaried,604,0,Critical Illness,7,High,5,1
+61,male,28.31,1,yes,northwest,28868.6639,married,respiratory,202166.53854030452,Salaried,511,1,Critical Illness,9,High,5,0
+24,male,28.5,0,yes,northeast,35147.52848,single,respiratory,342129.77655971335,Self-employed,603,0,Critical Illness,2,High,4,1
+25,male,35.625,0,no,northwest,2534.39375,single,hypertension,31679.163729913096,Salaried,549,0,Basic,1,Low,2,1
+21,male,36.85,0,no,southeast,1534.3045,single,hypertension,15673.316244158494,Salaried,543,1,Basic,10,Low,3,0
+23,male,32.56,0,no,southeast,1824.2854,single,none,13995.71035277139,Salaried,446,1,Basic,9,Low,5,0
+63,male,41.325,3,no,northwest,15555.18875,married,hypertension,111637.25723139521,Self-employed,710,0,Comprehensive,2,High,3,1
+49,male,37.51,2,no,southeast,9304.7019,married,hypertension,101595.96714206232,Salaried,677,1,Basic,8,Low,2,1
+18,female,31.35,0,no,southeast,1622.1885,single,none,12330.911277418807,Self-employed,513,1,Basic,10,Low,4,0
+51,female,39.5,1,no,southwest,9880.068,married,hypertension,86036.09131176291,Salaried,492,1,Basic,6,Low,3,0
+48,male,34.3,3,no,southwest,9563.029,married,none,140304.5967006469,Salaried,731,0,Basic,4,Low,2,1
+31,female,31.065,0,no,northeast,4347.02335,married,none,56226.424308342415,Salaried,521,0,Basic,6,Low,5,0
+54,female,21.47,3,no,northwest,12475.3513,married,none,92260.02978298638,Self-employed,680,0,Comprehensive,8,Low,2,1
+19,male,28.7,0,no,southwest,1253.936,single,none,10038.980708466044,Salaried,575,1,Basic,9,Low,0,0
+44,female,38.06,0,yes,southeast,48885.13561,married,hypertension,497096.2690685118,Self-employed,611,0,Critical Illness,4,High,3,1
+53,male,31.16,1,no,northwest,10461.9794,married,none,91138.60667986296,Unemployed,412,1,Comprehensive,9,Low,5,0
+19,female,32.9,0,no,southwest,1748.774,single,none,17915.947316265898,Salaried,600,1,Basic,8,Low,5,0
+61,female,25.08,0,no,southeast,24513.09126,married,none,244537.9499116993,Salaried,811,0,Critical Illness,10,High,5,1
+18,female,25.08,0,no,northeast,2196.4732,single,none,30831.264065357373,Salaried,489,1,Basic,3,Low,0,0
+61,male,43.4,0,no,southwest,12574.049,married,hypertension,98595.09757046637,Salaried,759,1,Comprehensive,6,Low,3,1
+21,male,25.7,0,yes,southwest,17942.106,single,respiratory,191763.49638589745,Unemployed,604,0,Comprehensive,4,High,5,1
+20,male,27.93,0,no,northeast,1967.0227,single,none,25442.834239333595,Salaried,594,0,Basic,1,Low,0,1
+31,female,23.6,2,no,southwest,4931.647,married,none,67167.78476641823,Unemployed,615,1,Basic,1,Low,1,1
+45,male,28.7,2,no,southwest,8027.968,married,none,103054.11216198708,Self-employed,711,0,Basic,8,Low,2,1
+44,female,23.98,2,no,southeast,8211.1002,married,none,92896.50271677846,Unemployed,710,0,Basic,6,Low,1,1
+62,female,39.2,0,no,southwest,13470.86,married,hypertension,200294.54952775696,Salaried,800,0,Comprehensive,5,Low,2,1
+29,male,34.4,0,yes,southwest,36197.699,single,respiratory,197362.7306173189,Salaried,520,0,Critical Illness,2,High,6,0
+43,male,26.03,0,no,northeast,6837.3687,married,none,66239.00551155853,Salaried,421,0,Basic,10,Low,1,1
+51,male,23.21,1,yes,southeast,22218.1149,married,respiratory,137566.31016163164,Salaried,733,0,Critical Illness,4,High,5,1
+19,male,30.25,0,yes,southeast,32548.3405,single,respiratory,169968.29941664237,Self-employed,715,0,Critical Illness,5,High,5,1
+38,female,28.93,1,no,southeast,5974.3847,married,none,39893.94947604809,Self-employed,606,1,Basic,2,Low,1,1
+37,male,30.875,3,no,northwest,6796.86325,married,none,99709.14933430192,Salaried,833,1,Basic,8,Low,2,1
+22,male,31.35,0,no,northwest,2643.2685,single,none,39645.561341677305,Salaried,408,0,Basic,4,Low,5,0
+21,male,23.75,0,no,northwest,3077.0955,single,none,17862.281647277396,Self-employed,422,1,Basic,6,Low,0,0
+24,female,25.27,0,no,northeast,3044.2133,single,none,33316.33821558509,Salaried,601,1,Basic,6,Low,1,1
+57,female,28.7,0,no,southwest,11455.28,married,none,90116.21098635453,Salaried,632,1,Comprehensive,3,Low,3,1
+56,male,32.11,1,no,northeast,11763.0009,married,none,145750.6916428135,Salaried,738,1,Comprehensive,8,Low,2,1
+27,male,33.66,0,no,southeast,2498.4144,single,none,18203.300508443608,Self-employed,541,1,Basic,3,Low,3,0
+51,male,22.42,0,no,northeast,9361.3268,married,none,69430.97052428512,Salaried,404,0,Basic,1,Low,5,0
+19,male,30.4,0,no,southwest,1256.299,single,none,12689.070122806534,Salaried,551,1,Basic,10,Low,2,0
+39,male,28.3,1,yes,southwest,21082.16,married,respiratory,279889.9871732492,Salaried,599,0,Critical Illness,2,High,4,0
+58,male,35.7,0,no,southwest,11362.755,married,hypertension,124510.5984411298,Unemployed,820,0,Comprehensive,1,Low,4,1
+20,male,35.31,0,no,southeast,27724.28875,single,hypertension,325232.41564416466,Salaried,823,0,Critical Illness,4,High,3,1
+45,male,30.495,2,no,northwest,8413.46305,married,none,118714.34434577306,Salaried,701,0,Basic,10,Low,2,1
+35,female,31.0,1,no,southwest,5240.765,married,none,77569.73134666464,Salaried,526,1,Basic,8,Low,4,0
+31,male,30.875,0,no,northeast,3857.75925,married,none,31044.798498757467,Salaried,472,1,Basic,4,Low,5,0
+50,female,27.36,0,no,northeast,25656.57526,married,none,362144.64909553685,Self-employed,773,0,Critical Illness,1,High,5,1
+32,female,44.22,0,no,southeast,3994.1778,married,hypertension,22132.920644801125,Self-employed,516,1,Basic,2,Low,2,0
+51,female,33.915,0,no,northeast,9866.30485,married,none,83092.38410039789,Self-employed,601,1,Basic,3,Low,5,1
+38,female,37.73,0,no,southeast,5397.6167,married,hypertension,62396.24451565748,Salaried,531,1,Basic,5,Low,3,0
+42,male,26.07,1,yes,southeast,38245.59327,married,respiratory,291231.4698972114,Salaried,613,0,Critical Illness,8,High,3,1
+18,female,33.88,0,no,southeast,11482.63485,single,none,156138.12626711105,Salaried,671,0,Comprehensive,1,Low,4,1
+19,female,30.59,0,no,northwest,24059.68019,single,none,226289.89394870642,Salaried,786,0,Critical Illness,9,High,3,1
+51,female,25.8,1,no,southwest,9861.025,married,none,80643.53146724454,Salaried,629,0,Basic,1,Low,5,1
+46,male,39.425,1,no,northeast,8342.90875,married,hypertension,82636.78134420661,Salaried,413,1,Basic,7,Low,2,0
+18,male,25.46,0,no,northeast,1708.0014,single,none,13300.160596833583,Salaried,606,1,Basic,9,Low,0,1
+57,male,42.13,1,yes,southeast,48675.5177,married,hypertension,480102.05744640465,Self-employed,581,0,Critical Illness,1,High,5,0
+62,female,31.73,0,no,northeast,14043.4767,married,none,177930.43126869094,Salaried,780,1,Comprehensive,1,Low,5,1
+59,male,29.7,2,no,southeast,12925.886,married,none,174746.08043593733,Salaried,767,0,Comprehensive,5,Low,5,1
+37,male,36.19,0,no,southeast,19214.70553,married,hypertension,181492.2358918474,Unemployed,711,0,Comprehensive,5,High,3,1
+64,male,40.48,0,no,southeast,13831.1152,married,hypertension,110786.55782878217,Salaried,810,1,Comprehensive,4,Low,5,1
+38,male,28.025,1,no,northeast,6067.12675,married,none,51086.82977758031,Salaried,555,1,Basic,3,Low,1,0
+33,female,38.9,3,no,southwest,5972.378,married,hypertension,67069.9815232043,Self-employed,441,0,Basic,4,Low,2,1
+46,female,30.2,2,no,southwest,8825.086,married,none,129342.70256013227,Salaried,806,1,Basic,8,Low,4,1
+46,female,28.05,1,no,southeast,8233.0975,married,none,55560.046595785396,Salaried,439,1,Basic,3,Low,2,0
+53,male,31.35,0,no,southeast,27346.04207,married,none,324638.0446098194,Self-employed,765,0,Critical Illness,4,High,5,1
+34,female,38.0,3,no,southwest,6196.448,married,hypertension,49558.90936851239,Salaried,594,0,Basic,10,Low,5,0
+20,female,31.79,0,no,southeast,3056.3881,single,none,24273.81150139072,Salaried,650,1,Basic,3,Low,4,1
+63,female,36.3,0,no,southeast,13887.204,married,hypertension,88055.40143347511,Self-employed,457,1,Comprehensive,1,Low,5,0
+54,female,47.41,0,yes,southeast,63770.42801,married,hypertension,683113.2986785356,Salaried,642,0,Critical Illness,10,High,5,1
+54,male,30.21,0,no,northwest,10231.4999,married,none,124084.82038716238,Salaried,776,1,Comprehensive,4,Low,4,1
+49,male,25.84,2,yes,northwest,23807.2406,married,respiratory,167841.99030984024,Salaried,720,0,Critical Illness,6,High,4,1
+28,male,35.435,0,no,northeast,3268.84665,single,hypertension,28215.27976910553,Salaried,528,1,Basic,2,Low,2,0
+54,female,46.7,2,no,southwest,11538.421,married,hypertension,139574.84232519494,Salaried,839,1,Comprehensive,9,Low,2,1
+25,female,28.595,0,no,northeast,3213.62205,single,none,35848.908869199855,Salaried,475,1,Basic,5,Low,0,0
+43,female,46.2,0,yes,southeast,45863.205,married,hypertension,487081.55557782657,Salaried,692,1,Critical Illness,7,High,6,1
+63,male,30.8,0,no,southwest,13390.559,married,none,75726.52376329563,Self-employed,598,1,Comprehensive,6,Low,3,0
+32,female,28.93,0,no,southeast,3972.9247,married,none,31318.706236040478,Salaried,639,1,Basic,1,Low,0,1
+62,male,21.4,0,no,southwest,12957.118,married,none,189781.3060810309,Salaried,756,0,Comprehensive,8,Low,2,1
+52,female,31.73,2,no,northwest,11187.6567,married,none,114438.61648919442,Self-employed,677,1,Comprehensive,8,Low,5,1
+25,female,41.325,0,no,northeast,17878.90068,single,hypertension,223798.2336924089,Salaried,792,0,Comprehensive,1,High,4,1
+28,male,23.8,0,no,southwest,3847.674,single,none,25208.37684889777,Unemployed,485,1,Basic,7,Low,0,0
+46,male,33.44,1,no,northeast,8334.5896,married,none,90166.11504611463,Salaried,632,1,Basic,3,Low,5,1
+34,male,34.21,0,no,southeast,3935.1799,married,none,29546.460598376114,Unemployed,459,0,Basic,4,Low,2,1
+35,female,34.105,3,yes,northwest,39983.42595,married,respiratory,511330.53660678887,Salaried,548,0,Critical Illness,6,High,6,0
+19,male,35.53,0,no,northwest,1646.4297,single,hypertension,19813.22973049388,Salaried,429,0,Basic,2,Low,3,0
+46,female,19.95,2,no,northwest,9193.8385,married,none,49528.85049728618,Self-employed,421,0,Basic,6,Low,2,1
+54,female,32.68,0,no,northeast,10923.9332,married,none,64989.20672730885,Salaried,492,1,Comprehensive,2,Low,3,0
+27,male,30.5,0,no,southwest,2494.022,single,none,14426.274611514062,Salaried,421,1,Basic,1,Low,3,0
+50,male,44.77,1,no,southeast,9058.7303,married,hypertension,46899.80392444498,Self-employed,430,1,Basic,5,Low,2,0
+18,female,32.12,0,no,southeast,2801.2588,single,none,33451.511917320146,Salaried,466,0,Basic,1,Low,3,0
+19,female,30.495,0,no,northwest,2128.43105,single,none,29829.53349473813,Salaried,565,1,Basic,1,Low,4,0
+38,female,40.565,1,no,northwest,6373.55735,married,hypertension,50933.201761667,Unemployed,576,1,Basic,3,Low,5,0
+41,male,30.59,2,no,northwest,7256.7231,married,none,96458.25170809003,Self-employed,774,0,Basic,7,Low,3,1
+49,female,31.9,5,no,southwest,11552.904,married,none,78983.80804967147,Unemployed,444,1,Comprehensive,3,Low,4,0
+48,male,40.565,2,yes,northwest,45702.02235,married,hypertension,271255.766993404,Salaried,539,1,Critical Illness,9,High,4,0
+31,female,29.1,0,no,southwest,3761.292,married,none,24269.266425437,Salaried,463,1,Basic,1,Low,0,0
+18,female,37.29,0,no,southeast,2219.4451,single,hypertension,31665.604216086038,Salaried,438,0,Basic,4,Low,5,0
+30,female,43.12,2,no,southeast,4753.6368,married,hypertension,52585.7327258898,Unemployed,474,1,Basic,5,Low,2,0
+62,female,36.86,1,no,northeast,31620.00106,married,hypertension,308640.3561107421,Unemployed,760,0,Critical Illness,2,High,4,1
+57,female,34.295,2,no,northeast,13224.05705,married,none,118586.79251055089,Salaried,705,0,Comprehensive,9,Low,5,1
+58,female,27.17,0,no,northwest,12222.8983,married,none,136110.53228748988,Unemployed,686,0,Comprehensive,4,Low,2,1
+22,male,26.84,0,no,southeast,1664.9996,single,none,19110.270619571227,Salaried,518,1,Basic,5,Low,1,0
+31,female,38.095,1,yes,northeast,58571.07448,married,hypertension,837114.487979687,Unemployed,539,1,Critical Illness,4,High,3,0
+52,male,30.2,1,no,southwest,9724.53,married,none,122493.53858463312,Salaried,731,0,Basic,6,Low,4,1
+25,female,23.465,0,no,northeast,3206.49135,single,none,45492.76009367362,Salaried,545,1,Basic,2,Low,1,0
+59,male,25.46,1,no,northeast,12913.9924,married,none,159828.65765868194,Salaried,800,0,Comprehensive,9,Low,5,1
+19,male,30.59,0,no,northwest,1639.5631,single,none,9253.83122993239,Salaried,521,1,Basic,1,Low,2,0
+39,male,45.43,2,no,southeast,6356.2707,married,hypertension,92037.40027202305,Salaried,828,0,Basic,2,Low,2,1
+32,female,23.65,1,no,southeast,17626.23951,married,none,126799.64236392327,Unemployed,738,1,Comprehensive,3,High,1,1
+19,male,20.7,0,no,southwest,1242.816,single,none,18081.374638378882,Salaried,484,1,Basic,8,Low,1,0
+33,female,28.27,1,no,southeast,4779.6023,married,none,62599.90955296447,Self-employed,635,0,Basic,7,Low,0,1
+21,male,20.235,0,no,northeast,3861.20965,single,none,46472.33200218642,Unemployed,553,1,Basic,5,Low,1,0
+34,female,30.21,1,yes,northwest,43943.8761,married,respiratory,633457.1775569407,Salaried,614,0,Critical Illness,7,High,4,1
+61,female,35.91,0,no,northeast,13635.6379,married,hypertension,156187.61204621015,Salaried,848,1,Comprehensive,9,Low,3,1
+38,female,30.69,1,no,southeast,5976.8311,married,none,66785.13900407852,Salaried,449,1,Basic,10,Low,4,0
+58,female,29.0,0,no,southwest,11842.442,married,none,72755.72412113432,Salaried,500,0,Comprehensive,6,Low,3,0
+47,male,19.57,1,no,northwest,8428.0693,married,none,89507.46483946036,Salaried,590,0,Basic,5,Low,2,1
+20,male,31.13,0,no,southeast,2566.4707,single,none,25914.599091532047,Salaried,517,1,Basic,7,Low,2,0
+21,female,21.85,0,yes,northeast,15359.1045,single,respiratory,98419.23541517805,Self-employed,716,1,Comprehensive,1,High,6,1
+41,male,40.26,0,no,southeast,5709.1644,married,hypertension,63069.59847071952,Salaried,471,0,Basic,8,Low,4,0
+46,female,33.725,1,no,northeast,8823.98575,married,none,110199.20748291482,Self-employed,821,1,Basic,4,Low,5,1
+42,female,29.48,2,no,southeast,7640.3092,married,none,103644.56817125033,Salaried,688,0,Basic,2,Low,0,1
+34,female,33.25,1,no,northeast,5594.8455,married,none,79363.45080019863,Self-employed,507,1,Basic,4,Low,5,0
+43,male,32.6,2,no,southwest,7441.501,married,none,100916.62320839558,Salaried,672,0,Basic,3,Low,5,1
+52,female,37.525,2,no,northwest,33471.97189,married,hypertension,332317.1072471033,Unemployed,752,0,Critical Illness,9,High,4,1
+18,female,39.16,0,no,southeast,1633.0444,single,hypertension,16720.15079646733,Salaried,613,1,Basic,6,Low,3,1
+51,male,31.635,0,no,northwest,9174.13565,married,none,86708.08539958113,Salaried,489,1,Basic,6,Low,5,0
+56,female,25.3,0,no,southwest,11070.535,married,none,87801.60859320941,Self-employed,559,1,Comprehensive,8,Low,2,0
+64,female,39.05,3,no,southeast,16085.1275,married,hypertension,208204.2471518004,Salaried,742,1,Comprehensive,9,High,4,1
+19,female,28.31,0,yes,northwest,17468.9839,single,respiratory,132400.65955005825,Salaried,584,0,Comprehensive,1,High,4,0
+51,female,34.1,0,no,southeast,9283.562,married,none,109930.52800223535,Unemployed,742,0,Basic,4,Low,2,1
+27,female,25.175,0,no,northeast,3558.62025,married,none,37388.87520512965,Salaried,594,1,Basic,9,Low,0,0
+59,female,23.655,0,yes,northwest,25678.77845,married,respiratory,142931.68474034927,Salaried,500,0,Critical Illness,7,High,5,0
+28,male,26.98,0,no,northeast,4435.0942,single,none,40528.65201859223,Salaried,410,1,Basic,7,Low,1,0
+30,male,37.8,2,yes,southwest,39241.442,married,hypertension,513307.96401720966,Salaried,735,0,Critical Illness,1,High,6,1
+47,female,29.37,1,no,southeast,8547.6913,married,none,111550.23248093981,Salaried,709,0,Basic,1,Low,3,1
+38,female,34.8,2,no,southwest,6571.544,married,none,56715.08035929994,Unemployed,649,1,Basic,2,Low,4,1
+18,female,33.155,0,no,northeast,2207.69745,single,none,11286.212919746233,Unemployed,545,1,Basic,8,Low,4,0
+34,female,19.0,3,no,northeast,6753.038,married,none,56975.753700947906,Self-employed,480,1,Basic,6,Low,0,0
+20,female,33.0,0,no,southeast,1880.07,single,none,13923.573918583335,Salaried,525,0,Basic,6,Low,4,0
+47,female,36.63,1,yes,southeast,42969.8527,married,hypertension,305550.94570929394,Salaried,665,0,Critical Illness,3,High,5,1
+56,female,28.595,0,no,northeast,11658.11505,married,none,149875.69328242325,Unemployed,673,0,Comprehensive,4,Low,3,1
+49,male,25.6,2,yes,southwest,23306.547,married,respiratory,253067.08388539092,Salaried,505,0,Critical Illness,8,High,5,0
+19,female,33.11,0,yes,southeast,34439.8559,single,respiratory,313709.91991757514,Self-employed,566,0,Critical Illness,4,High,6,0
+55,female,37.1,0,no,southwest,10713.644,married,hypertension,55520.182065063644,Salaried,528,0,Comprehensive,10,Low,3,0
+30,male,31.4,1,no,southwest,3659.346,married,none,29954.35238902086,Salaried,578,1,Basic,8,Low,3,0
+37,male,34.1,4,yes,southwest,40182.246,married,respiratory,498920.3465497124,Salaried,715,1,Critical Illness,7,High,4,1
+49,female,21.3,1,no,southwest,9182.17,married,none,136239.63159391133,Salaried,792,0,Basic,7,Low,5,1
+18,male,33.535,0,yes,northeast,34617.84065,single,respiratory,323889.8972421404,Salaried,657,0,Critical Illness,2,High,3,1
+59,male,28.785,0,no,northwest,12129.61415,married,none,62789.274816019606,Salaried,643,0,Comprehensive,2,Low,3,1
+29,female,26.03,0,no,northwest,3736.4647,married,none,43204.94827683517,Salaried,561,1,Basic,10,Low,1,0
+36,male,28.88,3,no,northeast,6748.5912,married,none,36966.785504234744,Salaried,428,0,Basic,6,Low,1,1
+33,male,42.46,1,no,southeast,11326.71487,married,hypertension,100200.66434396236,Self-employed,710,0,Comprehensive,10,Low,2,1
+58,male,38.0,0,no,southwest,11365.952,married,hypertension,74779.53993866695,Salaried,640,1,Comprehensive,1,Low,3,1
+44,female,38.95,0,yes,northwest,42983.4585,married,hypertension,469015.5146775783,Salaried,614,1,Critical Illness,8,High,3,1
+53,male,36.1,1,no,southwest,10085.846,married,hypertension,67489.72804946947,Salaried,638,0,Comprehensive,7,Low,2,1
+24,male,29.3,0,no,southwest,1977.815,single,none,28329.167876718377,Salaried,598,1,Basic,4,Low,0,0
+29,female,35.53,0,no,southeast,3366.6697,married,hypertension,30248.31293266554,Self-employed,502,1,Basic,9,Low,3,0
+40,male,22.705,2,no,northeast,7173.35995,married,none,56301.51609454415,Salaried,460,1,Basic,1,Low,0,0
+51,male,39.7,1,no,southwest,9391.346,married,hypertension,102273.39758464106,Salaried,768,1,Basic,2,Low,4,1
+64,male,38.19,0,no,northeast,14410.9321,married,hypertension,163422.55394644797,Salaried,728,0,Comprehensive,9,Low,3,1
+19,female,24.51,0,no,northwest,2709.1119,single,none,20353.3274260845,Salaried,509,1,Basic,1,Low,0,0
+35,female,38.095,2,no,northeast,24915.04626,married,hypertension,247812.95146115107,Salaried,819,0,Critical Illness,2,High,2,1
+39,male,26.41,0,yes,northeast,20149.3229,married,respiratory,146707.98375603138,Self-employed,724,1,Critical Illness,10,High,5,1
+56,male,33.66,4,no,southeast,12949.1554,married,none,173695.59835313595,Salaried,816,0,Comprehensive,1,Low,5,1
+33,male,42.4,5,no,southwest,6666.243,married,hypertension,37034.55106345945,Salaried,465,1,Basic,2,Low,2,0
+42,male,28.31,3,yes,northwest,32787.45859,married,respiratory,481743.3281969094,Salaried,548,1,Critical Illness,3,High,4,0
+61,male,33.915,0,no,northeast,13143.86485,married,none,144478.9647350375,Salaried,759,0,Comprehensive,6,Low,4,1
+23,female,34.96,0,no,northwest,4466.6214,single,none,38215.89017929631,Unemployed,611,0,Basic,2,Low,2,1
+43,male,35.31,2,no,southeast,18806.14547,married,hypertension,236163.78247648585,Salaried,693,0,Comprehensive,7,High,2,1
+48,male,30.78,3,no,northeast,10141.1362,married,none,106100.19763258807,Salaried,711,0,Comprehensive,2,Low,3,1
+39,male,26.22,1,no,northwest,6123.5688,married,none,49016.89593578919,Salaried,600,1,Basic,7,Low,1,0
+40,female,23.37,3,no,northeast,8252.2843,married,none,65133.98031437895,Salaried,504,1,Basic,5,Low,1,0
+18,male,28.5,0,no,northeast,1712.227,single,none,21256.86877616553,Self-employed,464,0,Basic,1,Low,1,1
+58,female,32.965,0,no,northeast,12430.95335,married,none,106407.7819326537,Unemployed,733,1,Comprehensive,7,Low,3,1
+49,female,42.68,2,no,southeast,9800.8882,married,hypertension,136979.5458729563,Self-employed,662,1,Basic,5,Low,3,1
+53,female,39.6,1,no,southeast,10579.711,married,hypertension,101763.92115400214,Self-employed,701,0,Comprehensive,6,Low,2,1
+48,female,31.13,0,no,southeast,8280.6227,married,none,116192.28887875554,Salaried,698,1,Basic,4,Low,2,1
+45,female,36.3,2,no,southeast,8527.532,married,hypertension,105319.01645380797,Unemployed,756,0,Basic,7,Low,5,1
+59,female,35.2,0,no,southeast,12244.531,married,hypertension,161338.77995633322,Self-employed,743,0,Comprehensive,9,Low,2,1
+52,female,25.3,2,yes,southeast,24667.419,married,respiratory,215438.73833417808,Salaried,503,0,Critical Illness,8,High,6,0
+26,female,42.4,1,no,southwest,3410.324,married,hypertension,19285.086165623783,Self-employed,534,1,Basic,3,Low,3,0
+27,male,33.155,0,no,northwest,4058.71245,single,none,21812.48780759779,Salaried,646,1,Basic,1,Low,4,1
+48,female,35.91,1,no,northeast,26392.26029,married,hypertension,196723.8699317294,Salaried,670,1,Critical Illness,5,High,4,1
+57,female,28.785,4,no,northeast,14394.39815,married,none,115352.27324151428,Salaried,835,0,Comprehensive,9,Low,3,1
+37,male,46.53,3,no,southeast,6435.6237,married,hypertension,53211.65279870182,Salaried,505,1,Basic,4,Low,2,0
+57,female,23.98,1,no,southeast,22192.43711,married,none,159759.42286593033,Salaried,715,0,Critical Illness,2,High,4,1
+32,female,31.54,1,no,northeast,5148.5526,married,none,39178.396519222784,Salaried,411,1,Basic,3,Low,4,0
+18,male,33.66,0,no,southeast,1136.3994,single,none,13525.390608107811,Salaried,563,1,Basic,2,Low,4,0
+64,female,22.99,0,yes,southeast,27037.9141,married,respiratory,240730.67059698794,Salaried,639,0,Critical Illness,1,High,5,1
+43,male,38.06,2,yes,southeast,42560.4304,married,hypertension,523320.34112465405,Salaried,668,1,Critical Illness,8,High,3,1
+49,male,28.7,1,no,southwest,8703.456,married,none,121701.68376922744,Self-employed,783,1,Basic,7,Low,2,1
+40,female,32.775,2,yes,northwest,40003.33225,married,respiratory,387195.8995871375,Salaried,650,0,Critical Illness,6,High,4,1
+62,male,32.015,0,yes,northeast,45710.20785,married,respiratory,461198.220571849,Self-employed,529,0,Critical Illness,10,High,4,0
+40,female,29.81,1,no,southeast,6500.2359,married,none,70058.73497126887,Salaried,418,1,Basic,6,Low,1,0
+30,male,31.57,3,no,southeast,4837.5823,married,none,30918.748125715312,Salaried,569,0,Basic,6,Low,2,1
+29,female,31.16,0,no,northeast,3943.5954,married,none,50429.870653280705,Salaried,466,1,Basic,1,Low,4,0
+36,male,29.7,0,no,southeast,4399.731,married,none,39817.542025983035,Salaried,592,1,Basic,1,Low,1,0
+41,female,31.02,0,no,southeast,6185.3208,married,none,37588.659183107266,Salaried,604,0,Basic,2,Low,4,1
+44,female,43.89,2,yes,southeast,46200.9851,married,hypertension,383271.6978599086,Salaried,582,0,Critical Illness,9,High,5,0
+45,male,21.375,0,no,northwest,7222.78625,married,none,37082.59168772513,Salaried,641,1,Basic,6,Low,3,1
+55,female,40.81,3,no,southeast,12485.8009,married,hypertension,149868.00882064324,Salaried,661,0,Comprehensive,5,Low,2,1
+60,male,31.35,3,yes,northwest,46130.5265,married,respiratory,341598.3996406617,Salaried,704,0,Critical Illness,10,High,3,1
+56,male,36.1,3,no,southwest,12363.547,married,hypertension,167450.33044586453,Salaried,719,0,Comprehensive,7,Low,4,1
+49,female,23.18,2,no,northwest,10156.7832,married,none,110200.52889474003,Self-employed,682,1,Comprehensive,6,Low,4,1
+21,female,17.4,0,no,southwest,2585.269,single,none,36406.25940476023,Salaried,624,0,Basic,2,Low,0,1
+19,male,20.3,0,no,southwest,1242.26,single,none,11672.299448086645,Self-employed,538,0,Basic,5,Low,1,1
+39,male,35.3,2,yes,southwest,40103.89,married,hypertension,357482.6805801206,Self-employed,514,0,Critical Illness,6,High,6,0
+53,male,24.32,0,no,northwest,9863.4718,married,none,133808.13452439685,Salaried,662,0,Basic,4,Low,4,1
+33,female,18.5,1,no,southwest,4766.022,married,none,44946.477533913225,Self-employed,489,0,Basic,2,Low,0,1
+53,male,26.41,2,no,northeast,11244.3769,married,none,147169.47987231522,Salaried,755,1,Comprehensive,6,Low,2,1
+42,male,26.125,2,no,northeast,7729.64575,married,none,41863.11866791765,Salaried,454,1,Basic,5,Low,1,0
+40,male,41.69,0,no,southeast,5438.7491,married,hypertension,77819.61218461365,Salaried,458,1,Basic,4,Low,3,0
+47,female,24.1,1,no,southwest,26236.57997,married,none,203053.14028895597,Salaried,799,0,Critical Illness,6,High,4,1
+27,male,31.13,0,yes,southeast,34806.4677,single,respiratory,263812.8907287582,Salaried,662,0,Critical Illness,1,High,5,1
+21,male,27.36,0,no,northeast,2104.1134,single,none,22731.77667411458,Self-employed,482,1,Basic,5,Low,0,0
+47,male,36.2,1,no,southwest,8068.185,married,hypertension,91326.87073041206,Salaried,473,1,Basic,1,Low,2,0
+20,male,32.395,0,no,northwest,2362.22905,single,none,21523.304595844806,Self-employed,492,0,Basic,10,Low,2,1
+24,male,23.655,0,no,northwest,2352.96845,single,none,18932.34088583628,Salaried,607,0,Basic,9,Low,0,1
+27,female,34.8,1,no,southwest,3577.999,married,none,40556.86496367576,Self-employed,414,1,Basic,1,Low,4,0
+26,female,40.185,0,no,northwest,3201.24515,married,hypertension,18068.761189051947,Salaried,462,1,Basic,4,Low,4,0
+53,female,32.3,2,no,northeast,29186.48236,married,none,430819.41987787286,Self-employed,750,1,Critical Illness,6,High,5,1
+41,male,35.75,1,yes,southeast,40273.6455,married,hypertension,322815.80199219944,Salaried,699,0,Critical Illness,10,High,5,1
+56,male,33.725,0,no,northwest,10976.24575,married,none,94069.53383789555,Salaried,807,0,Comprehensive,8,Low,3,1
+23,female,39.27,0,no,southeast,3500.6123,single,hypertension,26992.132795196023,Salaried,443,0,Basic,3,Low,5,0
+21,female,34.87,0,no,southeast,2020.5523,single,none,30185.83982656968,Unemployed,615,1,Basic,5,Low,3,1
+50,female,44.745,0,no,northeast,9541.69555,married,hypertension,113896.98692161278,Salaried,701,0,Basic,10,Low,3,1
+53,male,41.47,0,no,southeast,9504.3103,married,hypertension,94146.24407255431,Self-employed,681,0,Basic,2,Low,2,1
+34,female,26.41,1,no,northwest,5385.3379,married,none,57635.34396736503,Self-employed,543,1,Basic,2,Low,1,0
+47,female,29.545,1,no,northwest,8930.93455,married,none,97992.2506517386,Salaried,699,0,Basic,5,Low,2,1
+33,female,32.9,2,no,southwest,5375.038,married,none,38176.74121790263,Salaried,421,1,Basic,7,Low,3,0
+51,female,38.06,0,yes,southeast,44400.4064,married,hypertension,423870.75157271774,Salaried,515,0,Critical Illness,4,High,5,0
+49,male,28.69,3,no,northwest,10264.4421,married,none,59576.18280249707,Salaried,502,1,Comprehensive,10,Low,5,0
+31,female,30.495,3,no,northeast,6113.23105,married,none,74694.66592326736,Self-employed,489,0,Basic,1,Low,5,0
+36,female,27.74,0,no,northeast,5469.0066,married,none,47137.41239800531,Salaried,471,1,Basic,6,Low,0,0
+18,male,35.2,0,no,southeast,1727.54,single,hypertension,25784.61298632977,Self-employed,618,1,Basic,3,Low,4,1
+50,female,23.54,2,no,southeast,10107.2206,married,none,73729.30918235626,Salaried,461,1,Comprehensive,8,Low,5,0
+43,female,30.685,2,no,northwest,8310.83915,married,none,44940.27806191477,Self-employed,620,1,Basic,10,Low,4,1
+20,male,40.47,0,no,northeast,1984.4533,single,hypertension,29326.445099343444,Salaried,591,1,Basic,1,Low,4,0
+24,female,22.6,0,no,southwest,2457.502,single,none,33821.924851078715,Salaried,521,1,Basic,5,Low,0,0
+60,male,28.9,0,no,southwest,12146.971,married,none,65399.302936242835,Self-employed,543,1,Comprehensive,7,Low,4,0
+49,female,22.61,1,no,northwest,9566.9909,married,none,67504.35631327507,Salaried,569,1,Basic,2,Low,2,0
+60,male,24.32,1,no,northwest,13112.6048,married,none,114990.59617021382,Salaried,665,1,Comprehensive,8,Low,2,1
+51,female,36.67,2,no,northwest,10848.1343,married,hypertension,149718.9460063916,Salaried,742,1,Comprehensive,7,Low,3,1
+58,female,33.44,0,no,northwest,12231.6136,married,none,126421.8119192994,Salaried,684,1,Comprehensive,9,Low,5,1
+51,female,40.66,0,no,northeast,9875.6804,married,hypertension,50667.88220585033,Salaried,432,0,Basic,8,Low,2,1
+53,male,36.6,3,no,southwest,11264.541,married,hypertension,142124.61758086167,Salaried,820,1,Comprehensive,7,Low,3,1
+62,male,37.4,0,no,southwest,12979.358,married,hypertension,118232.76633841556,Salaried,830,0,Comprehensive,10,Low,3,1
+19,male,35.4,0,no,southwest,1263.249,single,hypertension,7492.25273116387,Salaried,607,1,Basic,8,Low,5,1
+50,female,27.075,1,no,northeast,10106.13425,married,none,109895.03949816045,Self-employed,793,0,Comprehensive,6,Low,4,1
+30,female,39.05,3,yes,southeast,40932.4295,married,hypertension,245464.28516735288,Salaried,644,0,Critical Illness,2,High,5,1
+41,male,28.405,1,no,northwest,6664.68595,married,none,85604.16749765603,Salaried,463,0,Basic,7,Low,0,1
+29,female,21.755,1,yes,northeast,16657.71745,married,respiratory,107093.46916180893,Salaried,664,1,Comprehensive,2,High,4,1
+18,female,40.28,0,no,northeast,2217.6012,single,hypertension,32583.529803647016,Salaried,570,0,Basic,2,Low,2,1
+41,female,36.08,1,no,southeast,6781.3542,married,hypertension,44842.33740409916,Self-employed,409,0,Basic,5,Low,2,1
+35,male,24.42,3,yes,southeast,19361.9988,married,respiratory,110289.77338873362,Salaried,727,0,Comprehensive,4,High,5,1
+53,male,21.4,1,no,southwest,10065.413,married,none,107758.7023183182,Self-employed,737,0,Comprehensive,4,Low,4,1
+24,female,30.1,0,no,southwest,4234.927,single,none,58521.99019603993,Salaried,627,1,Basic,9,Low,4,1
+48,female,27.265,1,no,northeast,9447.25035,married,none,49829.726180761565,Salaried,496,1,Basic,6,Low,4,0
+59,female,32.1,3,no,southwest,14007.222,married,none,160998.02837058547,Salaried,664,0,Comprehensive,7,Low,5,1
+49,female,34.77,1,no,northwest,9583.8933,married,none,89345.55812838556,Salaried,579,1,Basic,6,Low,2,0
+37,female,38.39,0,yes,southeast,40419.0191,married,hypertension,511397.10712382675,Salaried,539,0,Critical Illness,8,High,4,0
+26,male,23.7,0,no,southwest,3484.331,single,none,35260.48262738561,Salaried,618,0,Basic,4,Low,1,1
+23,male,31.73,0,yes,northeast,36189.1017,single,respiratory,492754.43142415024,Self-employed,591,1,Critical Illness,9,High,4,0
+29,male,35.5,0,yes,southwest,44585.45587,single,hypertension,281213.7598672849,Salaried,655,1,Critical Illness,5,High,6,1
+45,male,24.035,2,no,northeast,8604.48365,married,none,121301.07044412615,Self-employed,679,1,Basic,6,Low,2,1
+27,male,29.15,0,yes,southeast,18246.4955,single,respiratory,228911.4386921473,Salaried,584,0,Comprehensive,2,High,6,0
+53,male,34.105,0,yes,northeast,43254.41795,married,respiratory,315869.097733636,Unemployed,518,0,Critical Illness,1,High,4,0
+31,female,26.62,0,no,southeast,3757.8448,married,none,27629.552290553645,Self-employed,484,1,Basic,3,Low,1,0
+50,male,26.41,0,no,northwest,8827.2099,married,none,99222.82285470664,Self-employed,848,0,Basic,4,Low,3,1
+50,female,30.115,1,no,northwest,9910.35985,married,none,85559.7387413737,Salaried,615,1,Basic,6,Low,3,1
+34,male,27.0,2,no,southwest,11737.84884,married,none,122545.48498199509,Self-employed,757,0,Comprehensive,5,Low,1,1
+19,male,21.755,0,no,northwest,1627.28245,single,none,23394.425458328096,Salaried,529,1,Basic,5,Low,1,0
+47,female,36.0,1,no,southwest,8556.907,married,hypertension,116653.72799121829,Salaried,675,0,Basic,2,Low,3,1
+28,male,30.875,0,no,northwest,3062.50825,single,none,37975.7378836904,Salaried,424,0,Basic,2,Low,5,0
+37,female,26.4,0,yes,southeast,19539.243,married,respiratory,148681.2183173645,Self-employed,692,1,Comprehensive,5,High,3,1
+21,male,28.975,0,no,northwest,1906.35825,single,none,10999.761293208614,Self-employed,557,0,Basic,3,Low,1,1
+64,male,37.905,0,no,northwest,14210.53595,married,hypertension,174725.6591850133,Self-employed,716,0,Comprehensive,8,Low,4,1
+58,female,22.77,0,no,southeast,11833.7823,married,none,175593.88712763178,Self-employed,850,1,Comprehensive,7,Low,3,1
+24,male,33.63,0,no,northeast,17128.42608,single,none,105971.71171434631,Self-employed,828,0,Comprehensive,10,High,4,1
+31,male,27.645,2,no,northeast,5031.26955,married,none,63563.592032410656,Self-employed,577,1,Basic,4,Low,0,0
+39,female,22.8,3,no,northeast,7985.815,married,none,85604.17931792383,Salaried,573,1,Basic,2,Low,0,0
+47,female,27.83,0,yes,southeast,23065.4207,married,respiratory,233337.71462205067,Salaried,541,0,Critical Illness,8,High,4,0
+30,male,37.43,3,no,northeast,5428.7277,married,hypertension,50090.87227686182,Salaried,408,1,Basic,2,Low,2,0
+18,male,38.17,0,yes,southeast,36307.7983,single,hypertension,227834.05992309377,Salaried,619,0,Critical Illness,3,High,6,1
+22,female,34.58,0,no,northeast,3925.7582,single,none,36006.95092635326,Self-employed,621,1,Basic,2,Low,2,1
+23,male,35.2,0,no,southwest,2416.955,single,hypertension,13698.602718625245,Salaried,526,0,Basic,7,Low,2,1
+33,male,27.1,1,yes,southwest,19040.876,married,respiratory,273346.2258794092,Salaried,583,0,Comprehensive,4,High,4,0
+27,male,26.03,0,no,northeast,3070.8087,single,none,16656.92713278031,Salaried,415,1,Basic,5,Low,1,0
+45,female,25.175,2,no,northeast,9095.06825,married,none,83775.45797492523,Salaried,413,0,Basic,3,Low,2,1
+57,female,31.825,0,no,northwest,11842.62375,married,none,69937.29932281772,Self-employed,424,1,Comprehensive,9,Low,2,0
+47,male,32.3,1,no,southwest,8062.764,married,none,62166.576103602616,Salaried,416,1,Basic,4,Low,2,0
+42,female,29.0,1,no,southwest,7050.642,married,none,68070.2672413843,Salaried,621,0,Basic,2,Low,1,1
+64,female,39.7,0,no,southwest,14319.031,married,hypertension,191945.2381958731,Salaried,664,0,Comprehensive,9,Low,5,1
+38,female,19.475,2,no,northwest,6933.24225,married,none,93658.34199307117,Salaried,650,1,Basic,2,Low,1,1
+61,male,36.1,3,no,southwest,27941.28758,married,hypertension,388648.96670442214,Salaried,814,0,Critical Illness,10,High,3,1
+53,female,26.7,2,no,southwest,11150.78,married,none,94935.07617364703,Salaried,777,0,Comprehensive,10,Low,2,1
+44,female,36.48,0,no,northeast,12797.20962,married,hypertension,165434.9066441088,Unemployed,652,1,Comprehensive,5,Low,2,1
+19,female,28.88,0,yes,northwest,17748.5062,single,respiratory,196556.36932973674,Salaried,730,0,Comprehensive,3,High,6,1
+41,male,34.2,2,no,northwest,7261.741,married,none,107675.76205274343,Unemployed,695,0,Basic,10,Low,4,1
+51,male,33.33,3,no,southeast,10560.4917,married,none,150130.56198085926,Salaried,735,0,Comprehensive,9,Low,3,1
+40,male,32.3,2,no,northwest,6986.697,married,none,63891.44893576875,Salaried,521,1,Basic,4,Low,4,0
+45,male,39.805,0,no,northeast,7448.40395,married,hypertension,48530.86325059089,Unemployed,441,1,Basic,6,Low,2,0
+35,male,34.32,3,no,southeast,5934.3798,married,none,59280.73058128184,Salaried,448,1,Basic,4,Low,5,0
+53,male,28.88,0,no,northwest,9869.8102,married,none,88720.6275914693,Self-employed,486,1,Basic,10,Low,3,0
+30,male,24.4,3,yes,southwest,18259.216,married,respiratory,184636.25528590893,Self-employed,658,1,Comprehensive,4,High,4,1
+18,male,41.14,0,no,southeast,1146.7966,single,hypertension,17001.79581484004,Salaried,441,0,Basic,8,Low,4,0
+51,male,35.97,1,no,southeast,9386.1613,married,hypertension,121954.53285601993,Self-employed,841,0,Basic,3,Low,4,1
+50,female,27.6,1,yes,southwest,24520.264,married,respiratory,189728.81728577,Salaried,700,0,Critical Illness,8,High,3,1
+31,female,29.26,1,no,southeast,4350.5144,married,none,55946.274013311624,Salaried,601,1,Basic,2,Low,0,1
+35,female,27.7,3,no,southwest,6414.178,married,none,89648.01144968417,Unemployed,603,1,Basic,3,Low,1,1
+60,male,36.955,0,no,northeast,12741.16745,married,hypertension,110923.79298683241,Self-employed,749,0,Comprehensive,2,Low,3,1
+21,male,36.86,0,no,northwest,1917.3184,single,hypertension,11945.209569679284,Unemployed,609,0,Basic,3,Low,4,1
+29,male,22.515,0,no,northeast,5209.57885,single,none,58272.08097955133,Salaried,440,0,Basic,2,Low,1,1
+62,female,29.92,0,no,southeast,13457.9608,married,none,178591.2678888044,Salaried,831,0,Comprehensive,9,Low,2,1
+39,female,41.8,0,no,southeast,5662.225,married,hypertension,61970.829888615044,Salaried,485,1,Basic,6,Low,4,0
+19,male,27.6,0,no,southwest,1252.407,single,none,7619.466201601326,Salaried,456,0,Basic,2,Low,1,1
+22,female,23.18,0,no,northeast,2731.9122,single,none,32328.2845998572,Salaried,577,1,Basic,2,Low,1,0
+53,male,20.9,0,yes,southeast,21195.818,married,respiratory,297307.79007664014,Salaried,604,1,Critical Illness,3,High,5,1
+39,female,31.92,2,no,northwest,7209.4918,married,none,107393.64853783959,Salaried,682,1,Basic,7,Low,2,1
+27,male,28.5,0,yes,northwest,18310.742,single,respiratory,178561.00903241098,Salaried,607,0,Comprehensive,2,High,6,1
+30,male,44.22,2,no,southeast,4266.1658,married,hypertension,41842.07823495319,Unemployed,448,1,Basic,1,Low,3,0
+30,female,22.895,1,no,northeast,4719.52405,married,none,26097.87332778643,Unemployed,498,0,Basic,5,Low,0,1
+58,female,33.1,0,no,southwest,11848.141,married,none,111331.5326219425,Self-employed,720,0,Comprehensive,1,Low,5,1
+33,male,24.795,0,yes,northeast,17904.52705,married,respiratory,92132.54133100492,Salaried,637,1,Comprehensive,2,High,5,1
+42,female,26.18,1,no,southeast,7046.7222,married,none,102014.9209754911,Self-employed,703,0,Basic,3,Low,0,1
+64,female,35.97,0,no,southeast,14313.8463,married,hypertension,105007.3768392009,Salaried,803,1,Comprehensive,10,Low,5,1
+21,male,22.3,0,no,southwest,2103.08,single,none,16542.559808984613,Salaried,425,0,Basic,5,Low,1,1
+18,female,42.24,0,yes,southeast,38792.6856,single,hypertension,446880.875753269,Self-employed,733,0,Critical Illness,7,High,6,1
+23,male,26.51,0,no,southeast,1815.8759,single,none,18068.638369518805,Salaried,642,0,Basic,6,Low,1,1
+45,female,35.815,0,no,northwest,7731.85785,married,hypertension,86492.41238189288,Self-employed,497,1,Basic,10,Low,5,0
+40,female,41.42,1,no,northwest,28476.73499,married,hypertension,398654.1011447016,Salaried,806,0,Critical Illness,2,High,5,1
+19,female,36.575,0,no,northwest,2136.88225,single,hypertension,31045.213324192766,Salaried,458,0,Basic,6,Low,2,1
+18,male,30.14,0,no,southeast,1131.5066,single,none,7745.432971699604,Salaried,542,0,Basic,7,Low,4,0
+25,male,25.84,0,no,northeast,3309.7926,single,none,36951.397648306396,Salaried,491,0,Basic,3,Low,0,1
+46,female,30.8,3,no,southwest,9414.92,married,none,140580.88526126626,Salaried,759,0,Basic,8,Low,3,1
+33,female,42.94,3,no,northwest,6360.9936,married,hypertension,87214.79924230321,Salaried,631,1,Basic,1,Low,2,1
+54,male,21.01,2,no,southeast,11013.7119,married,none,68946.23623154557,Unemployed,619,0,Comprehensive,4,Low,2,1
+28,male,22.515,0,no,northeast,4428.88785,single,none,23815.89183521453,Salaried,416,1,Basic,4,Low,1,0
+36,male,34.43,2,no,southeast,5584.3057,married,none,68923.50796568378,Salaried,528,0,Basic,8,Low,5,0
+20,female,31.46,0,no,southeast,1877.9294,single,none,24500.02833661616,Salaried,510,1,Basic,6,Low,3,0
+24,female,24.225,0,no,northwest,2842.76075,single,none,21816.560763078483,Salaried,534,1,Basic,4,Low,1,0
+23,male,37.1,0,no,southwest,3597.596,single,hypertension,38880.58074580018,Self-employed,456,1,Basic,5,Low,2,0
+47,female,26.125,1,yes,northeast,23401.30575,married,respiratory,154204.46221217647,Salaried,707,0,Critical Illness,3,High,6,1
+33,female,35.53,0,yes,northwest,55135.40209,married,hypertension,363718.1870238059,Salaried,539,0,Critical Illness,5,High,5,0
+45,male,33.7,1,no,southwest,7445.918,married,none,40142.914569809225,Self-employed,623,0,Basic,9,Low,2,1
+26,male,17.67,0,no,northwest,2680.9493,single,none,26972.118808475196,Salaried,628,1,Basic,9,Low,0,1
+18,female,31.13,0,no,southeast,1621.8827,single,none,20264.1144156946,Salaried,572,1,Basic,4,Low,3,0
+44,female,29.81,2,no,southeast,8219.2039,married,none,64970.15470674503,Self-employed,514,1,Basic,2,Low,1,0
+60,male,24.32,0,no,northwest,12523.6048,married,none,149223.19067060802,Salaried,812,0,Comprehensive,6,Low,2,1
+64,female,31.825,2,no,northeast,16069.08475,married,none,171984.62893061998,Salaried,768,0,Comprehensive,10,High,5,1
+56,male,31.79,2,yes,southeast,43813.8661,married,respiratory,254272.90563508758,Salaried,725,1,Critical Illness,5,High,4,1
+36,male,28.025,1,yes,northeast,20773.62775,married,respiratory,249897.219964411,Salaried,562,1,Critical Illness,6,High,5,0
+41,male,30.78,3,yes,northeast,39597.4072,married,respiratory,334247.3026832019,Self-employed,710,0,Critical Illness,2,High,3,1
+39,male,21.85,1,no,northwest,6117.4945,married,none,83638.7360017117,Salaried,636,1,Basic,8,Low,1,1
+63,male,33.1,0,no,southwest,13393.756,married,none,169399.45363671717,Salaried,719,0,Comprehensive,10,Low,3,1
+36,female,25.84,0,no,northwest,5266.3656,married,none,67746.88966975939,Salaried,417,1,Basic,3,Low,1,0
+28,female,23.845,2,no,northwest,4719.73655,married,none,43240.91285566041,Salaried,464,1,Basic,9,Low,1,0
+58,male,34.39,0,no,northwest,11743.9341,married,none,78953.4980143459,Salaried,484,1,Comprehensive,8,Low,2,0
+36,male,33.82,1,no,northwest,5377.4578,married,none,54539.29639095779,Salaried,621,1,Basic,3,Low,3,1
+42,male,35.97,2,no,southeast,7160.3303,married,hypertension,96009.51768249433,Salaried,809,1,Basic,7,Low,2,1
+36,male,31.5,0,no,southwest,4402.233,married,none,40561.24906794055,Salaried,500,0,Basic,5,Low,3,0
+56,female,28.31,0,no,northeast,11657.7189,married,none,64940.285554196606,Salaried,514,1,Comprehensive,7,Low,4,0
+35,female,23.465,2,no,northeast,6402.29135,married,none,41110.19391283453,Salaried,500,0,Basic,4,Low,1,1
+59,female,31.35,0,no,northwest,12622.1795,married,none,175859.19528107299,Salaried,714,0,Comprehensive,9,Low,2,1
+21,male,31.1,0,no,southwest,1526.312,single,none,9984.783746104857,Unemployed,414,1,Basic,2,Low,2,0
+59,male,24.7,0,no,northeast,12323.936,married,none,88430.15756996603,Unemployed,593,1,Comprehensive,6,Low,2,0
+23,female,32.78,0,yes,southeast,36021.0112,single,respiratory,334069.78366375057,Salaried,572,0,Critical Illness,4,High,3,0
+57,female,29.81,0,yes,southeast,27533.9129,married,respiratory,151030.1580761157,Salaried,637,0,Critical Illness,5,High,6,1
+53,male,30.495,0,no,northeast,10072.05505,married,none,105123.116432066,Unemployed,687,1,Comprehensive,6,Low,5,1
+60,female,32.45,0,yes,southeast,45008.9555,married,respiratory,551166.6081966704,Self-employed,580,0,Critical Illness,1,High,5,0
+51,female,34.2,1,no,southwest,9872.701,married,none,80690.5918317288,Salaried,418,0,Basic,6,Low,4,0
+23,male,50.38,0,no,southeast,2438.0552,single,hypertension,16319.595666409039,Salaried,553,0,Basic,3,Low,3,0
+27,female,24.1,0,no,southwest,2974.126,married,none,38446.05657538363,Self-employed,591,1,Basic,5,Low,1,0
+55,male,32.775,0,no,northwest,10601.63225,married,none,156252.2218140175,Salaried,741,0,Comprehensive,10,Low,4,1
+37,female,30.78,0,yes,northeast,37270.1512,married,respiratory,518217.0636211833,Salaried,531,0,Critical Illness,3,High,3,0
+61,male,32.3,2,no,northwest,14119.62,married,none,137040.93611814457,Salaried,759,1,Comprehensive,5,Low,3,1
+46,female,35.53,0,yes,northeast,42111.6647,married,hypertension,455608.9344876805,Self-employed,735,0,Critical Illness,7,High,6,1
+53,female,23.75,2,no,northeast,11729.6795,married,none,162383.9848613251,Self-employed,665,0,Comprehensive,5,Low,2,1
+49,female,23.845,3,yes,northeast,24106.91255,married,respiratory,220520.8384688327,Salaried,737,0,Critical Illness,5,High,6,1
+20,female,29.6,0,no,southwest,1875.344,single,none,27543.25604175508,Salaried,633,1,Basic,3,Low,1,1
+48,female,33.11,0,yes,southeast,40974.1649,married,respiratory,232807.32740016747,Self-employed,642,0,Critical Illness,1,High,4,1
+25,male,24.13,0,yes,northwest,15817.9857,single,respiratory,200075.18050068844,Salaried,571,0,Comprehensive,2,High,6,0
+25,female,32.23,0,no,southeast,18218.16139,single,none,202689.1390250455,Self-employed,772,1,Comprehensive,9,High,2,1
+57,male,28.1,0,no,southwest,10965.446,married,none,151357.530264836,Unemployed,805,0,Comprehensive,4,Low,2,1
+37,female,47.6,2,yes,southwest,46113.511,married,hypertension,561436.176950813,Salaried,615,0,Critical Illness,1,High,4,1
+38,female,28.0,3,no,southwest,7151.092,married,none,103245.69322479249,Salaried,651,1,Basic,3,Low,1,1
+55,female,33.535,2,no,northwest,12269.68865,married,none,140549.1093525272,Self-employed,741,0,Comprehensive,9,Low,2,1
+36,female,19.855,0,no,northeast,5458.04645,married,none,67057.99848704427,Self-employed,473,1,Basic,3,Low,1,0
+51,male,25.4,0,no,southwest,8782.469,married,none,90842.02284013022,Self-employed,557,1,Basic,3,Low,4,0
+40,male,29.9,2,no,southwest,6600.361,married,none,56996.135347998614,Salaried,574,1,Basic,4,Low,0,0
+18,male,37.29,0,no,southeast,1141.4451,single,hypertension,7096.945399947106,Self-employed,415,1,Basic,4,Low,4,0
+57,male,43.7,1,no,southwest,11576.13,married,hypertension,121581.54600574428,Salaried,760,0,Comprehensive,4,Low,3,1
+61,male,23.655,0,no,northeast,13129.60345,married,none,181180.01279912022,Salaried,729,0,Comprehensive,8,Low,5,1
+25,female,24.3,0,no,southwest,4391.652,single,none,58676.569326990524,Salaried,468,1,Basic,5,Low,1,0
+50,male,36.2,0,no,southwest,8457.818,married,hypertension,88954.13428940506,Self-employed,568,1,Basic,4,Low,3,0
+26,female,29.48,1,no,southeast,3392.3652,married,none,37325.855409619464,Salaried,635,0,Basic,3,Low,0,1
+42,male,24.86,0,no,southeast,5966.8874,married,none,46759.49681845499,Salaried,510,0,Basic,4,Low,1,1
+43,male,30.1,1,no,southwest,6849.026,married,none,60055.440588486796,Salaried,413,1,Basic,2,Low,2,0
+44,male,21.85,3,no,northeast,8891.1395,married,none,97683.79729885884,Self-employed,679,0,Basic,3,Low,1,1
+23,female,28.12,0,no,northwest,2690.1138,single,none,15269.254672189378,Self-employed,403,1,Basic,3,Low,0,0
+49,female,27.1,1,no,southwest,26140.3603,married,none,356083.96532301686,Self-employed,705,0,Critical Illness,1,High,2,1
+33,male,33.44,5,no,southeast,6653.7886,married,none,58739.211156574594,Unemployed,412,1,Basic,3,Low,4,0
+41,male,28.8,1,no,southwest,6282.235,married,none,89444.98113258896,Self-employed,411,1,Basic,5,Low,0,0
+37,female,29.5,2,no,southwest,6311.952,married,none,52878.83939166964,Salaried,581,1,Basic,5,Low,1,0
+22,male,34.8,0,no,southwest,3443.064,single,none,41298.29731052884,Unemployed,592,1,Basic,2,Low,3,0
+23,male,27.36,0,no,northwest,2789.0574,single,none,16642.87827051219,Salaried,628,1,Basic,3,Low,1,1
+21,female,22.135,0,no,northeast,2585.85065,single,none,14748.353150641977,Self-employed,431,1,Basic,1,Low,1,0
+51,female,37.05,3,yes,northeast,46255.1125,married,hypertension,423691.3586114475,Salaried,631,0,Critical Illness,1,High,5,1
+25,male,26.695,0,no,northwest,4877.98105,single,none,55723.558120318216,Salaried,650,0,Basic,4,Low,0,1
+32,male,28.93,1,yes,southeast,19719.6947,married,respiratory,184578.17031154377,Salaried,521,0,Comprehensive,1,High,4,0
+57,male,28.975,0,yes,northeast,27218.43725,married,respiratory,165467.98610433986,Salaried,655,0,Critical Illness,7,High,5,1
+36,female,30.02,0,no,northwest,5272.1758,married,none,26629.12310540696,Self-employed,514,1,Basic,5,Low,4,0
+22,male,39.5,0,no,southwest,1682.597,single,hypertension,13029.139618412224,Salaried,634,0,Basic,3,Low,5,1
+57,male,33.63,1,no,northwest,11945.1327,married,none,67584.33504623285,Self-employed,533,1,Comprehensive,9,Low,5,0
+64,female,26.885,0,yes,northwest,29330.98315,married,respiratory,191880.51810185998,Salaried,527,0,Critical Illness,4,High,4,0
+36,female,29.04,4,no,southeast,7243.8136,married,none,95511.98567388402,Self-employed,784,1,Basic,7,Low,0,1
+54,male,24.035,0,no,northeast,10422.91665,married,none,99283.9647623831,Salaried,666,0,Comprehensive,10,Low,2,1
+47,male,38.94,2,yes,southeast,44202.6536,married,hypertension,342208.9733986777,Self-employed,570,0,Critical Illness,5,High,6,0
+62,male,32.11,0,no,northeast,13555.0049,married,none,144196.9455999844,Salaried,669,0,Comprehensive,7,Low,5,1
+61,female,44.0,0,no,southwest,13063.883,married,hypertension,157087.12861182488,Salaried,693,0,Comprehensive,4,Low,3,1
+43,female,20.045,2,yes,northeast,19798.05455,married,respiratory,164390.77881589634,Salaried,680,0,Comprehensive,9,High,5,1
+19,male,25.555,0,no,northwest,2221.56445,single,none,20977.241852141382,Salaried,427,0,Basic,3,Low,0,1
+18,female,40.26,0,no,southeast,1634.5734,single,hypertension,15288.466041182395,Self-employed,629,0,Basic,4,Low,2,1
+19,female,22.515,0,no,northwest,2117.33885,single,none,14502.799651741123,Salaried,620,1,Basic,1,Low,0,1
+49,male,22.515,0,no,northeast,8688.85885,married,none,76778.29303096709,Salaried,530,0,Basic,8,Low,4,0
+60,male,40.92,0,yes,southeast,48673.5588,married,hypertension,282237.99335389974,Self-employed,517,0,Critical Illness,5,High,3,0
+26,male,27.265,0,no,northeast,4661.28635,single,none,29244.40231339122,Salaried,464,1,Basic,8,Low,1,0
+49,male,36.85,0,no,southeast,8125.7845,married,hypertension,93933.38096517666,Self-employed,731,0,Basic,2,Low,5,1
+60,female,35.1,0,no,southwest,12644.589,married,hypertension,95134.49472417262,Self-employed,686,1,Comprehensive,1,Low,2,1
+26,female,29.355,2,no,northeast,4564.19145,married,none,45437.53014760001,Salaried,400,1,Basic,6,Low,0,0
+27,male,32.585,0,no,northeast,4846.92015,single,none,72306.30533242799,Self-employed,521,1,Basic,5,Low,5,0
+44,female,32.34,1,no,southeast,7633.7206,married,none,56363.62584789119,Salaried,509,1,Basic,6,Low,5,0
+63,male,39.8,3,no,southwest,15170.069,married,hypertension,80733.69074665224,Salaried,630,1,Comprehensive,5,High,5,1
+32,female,24.6,0,yes,southwest,17496.306,married,respiratory,176491.45966147818,Salaried,612,1,Comprehensive,5,High,4,1
+22,male,28.31,0,no,northwest,2639.0429,single,none,20497.616793397818,Salaried,479,0,Basic,4,Low,0,1
+18,male,31.73,0,yes,northeast,33732.6867,single,respiratory,372496.2451781904,Self-employed,596,0,Critical Illness,2,High,6,0
+59,female,26.695,3,no,northwest,14382.70905,married,none,97354.21768576182,Salaried,766,0,Comprehensive,5,Low,4,1
+44,female,27.5,1,no,southwest,7626.993,married,none,66550.85825067606,Unemployed,548,1,Basic,2,Low,1,0
+33,male,24.605,2,no,northwest,5257.50795,married,none,69305.48723346155,Salaried,404,1,Basic,10,Low,1,0
+24,female,33.99,0,no,southeast,2473.3341,single,none,23589.97429476063,Salaried,584,1,Basic,5,Low,2,0
+43,female,26.885,0,yes,northwest,21774.32215,married,respiratory,242304.11100289406,Salaried,702,0,Critical Illness,5,High,6,1
+45,male,22.895,0,yes,northeast,35069.37452,married,respiratory,487839.5537806791,Salaried,647,0,Critical Illness,9,High,5,1
+61,female,28.2,0,no,southwest,13041.921,married,none,138005.9766035757,Self-employed,831,0,Comprehensive,5,Low,5,1
+35,female,34.21,1,no,southeast,5245.2269,married,none,29338.850904020568,Salaried,568,1,Basic,8,Low,5,0
+62,female,25.0,0,no,southwest,13451.122,married,none,127041.79320220985,Salaried,838,0,Comprehensive,1,Low,3,1
+62,female,33.2,0,no,southwest,13462.52,married,none,106740.83578164384,Unemployed,661,1,Comprehensive,7,Low,5,1
+38,male,31.0,1,no,southwest,5488.262,married,none,57034.58195138708,Salaried,516,1,Basic,8,Low,3,0
+34,male,35.815,0,no,northwest,4320.41085,married,hypertension,53872.777991482624,Salaried,611,0,Basic,3,Low,5,1
+43,male,23.2,0,no,southwest,6250.435,married,none,73403.85642504787,Self-employed,468,1,Basic,9,Low,1,0
+50,male,32.11,2,no,northeast,25333.33284,married,none,184259.6557273979,Salaried,660,0,Critical Illness,9,High,3,1
+19,female,23.4,0,no,southwest,2913.569,single,none,32463.771899163003,Salaried,566,1,Basic,10,Low,0,0
+57,female,20.1,1,no,southwest,12032.326,married,none,77454.70563280268,Salaried,558,0,Comprehensive,2,Low,4,0
+62,female,39.16,0,no,southeast,13470.8044,married,hypertension,200472.26548494463,Salaried,770,1,Comprehensive,10,Low,2,1
+41,male,34.21,1,no,southeast,6289.7549,married,none,32272.936407820853,Salaried,582,0,Basic,2,Low,4,0
+26,male,46.53,0,no,southeast,2927.0647,single,hypertension,24183.14081041565,Salaried,550,1,Basic,1,Low,4,0
+39,female,32.5,1,no,southwest,6238.298,married,none,90267.93033526963,Salaried,588,1,Basic,5,Low,4,0
+46,male,25.8,5,no,southwest,10096.97,married,none,95150.68993081297,Salaried,774,1,Comprehensive,4,Low,3,1
+45,female,35.3,0,no,southwest,7348.142,married,hypertension,59635.83478743384,Unemployed,580,1,Basic,1,Low,2,0
+32,male,37.18,2,no,southeast,4673.3922,married,hypertension,41998.43633590936,Salaried,400,1,Basic,1,Low,5,0
+59,female,27.5,0,no,southwest,12233.828,married,none,167872.0757807976,Salaried,825,1,Comprehensive,1,Low,2,1
+44,male,29.735,2,no,northeast,32108.66282,married,none,376788.71600874356,Self-employed,778,1,Critical Illness,1,High,0,1
+39,female,24.225,5,no,northwest,8965.79575,married,none,120534.18265486276,Unemployed,771,0,Basic,4,Low,1,1
+18,male,26.18,0,no,southeast,2304.0022,single,none,27343.02116149098,Unemployed,582,1,Basic,2,Low,0,0
+53,male,29.48,0,no,southeast,9487.6442,married,none,63644.413649377064,Unemployed,548,1,Basic,6,Low,2,0
+18,male,23.21,0,no,southeast,1121.8739,single,none,7191.835758743462,Salaried,612,1,Basic,2,Low,0,1
+50,female,46.09,1,no,southeast,9549.5651,married,hypertension,112411.7012688418,Salaried,830,0,Basic,5,Low,4,1
+18,female,40.185,0,no,northeast,2217.46915,single,hypertension,27775.88720821884,Salaried,420,1,Basic,5,Low,4,0
+19,male,22.61,0,no,northwest,1628.4709,single,none,9189.557439691256,Salaried,572,0,Basic,5,Low,1,1
+62,male,39.93,0,no,southeast,12982.8747,married,hypertension,139036.83528654138,Salaried,753,0,Comprehensive,8,Low,5,1
+56,female,35.8,1,no,southwest,11674.13,married,hypertension,147941.34022258455,Unemployed,773,1,Comprehensive,9,Low,4,1
+42,male,35.8,2,no,southwest,7160.094,married,hypertension,44431.562395678186,Salaried,527,1,Basic,6,Low,3,0
+37,male,34.2,1,yes,northeast,39047.285,married,respiratory,451091.6047850606,Unemployed,596,0,Critical Illness,2,High,6,0
+42,male,31.255,0,no,northwest,6358.77645,married,none,35433.319136920145,Salaried,452,1,Basic,3,Low,2,0
+25,male,29.7,0,yes,southwest,19933.458,single,respiratory,172550.88277209393,Salaried,597,1,Comprehensive,5,High,6,0
+57,male,18.335,0,no,northeast,11534.87265,married,none,148025.12825047135,Self-employed,702,1,Comprehensive,8,Low,2,1
+51,male,42.9,2,yes,southeast,47462.894,married,hypertension,467704.4182711397,Salaried,571,1,Critical Illness,7,High,5,0
+30,female,28.405,1,no,northwest,4527.18295,married,none,50360.16636050471,Self-employed,412,0,Basic,9,Low,0,1
+44,male,30.2,2,yes,southwest,38998.546,married,respiratory,203578.03268551265,Salaried,672,0,Critical Illness,10,High,3,1
+34,male,27.835,1,yes,northwest,20009.63365,married,respiratory,117622.42867154354,Salaried,538,0,Critical Illness,1,High,3,0
+31,male,39.49,1,no,southeast,3875.7341,married,hypertension,50502.54095942959,Salaried,495,1,Basic,2,Low,4,0
+54,male,30.8,1,yes,southeast,41999.52,married,respiratory,250079.7616129994,Salaried,686,0,Critical Illness,9,High,4,1
+24,male,26.79,0,no,northwest,12609.88702,single,none,68199.72957755558,Salaried,635,1,Comprehensive,6,Low,1,1
+43,male,34.96,1,yes,northeast,41034.2214,married,respiratory,282244.05450608046,Salaried,749,0,Critical Illness,6,High,3,1
+48,male,36.67,1,no,northwest,28468.91901,married,hypertension,163425.6735918406,Salaried,755,0,Critical Illness,5,High,3,1
+19,female,39.615,0,no,northwest,2730.10785,single,hypertension,33118.062722270915,Salaried,564,1,Basic,3,Low,2,0
+29,female,25.9,0,no,southwest,3353.284,married,none,34005.86633975332,Salaried,518,1,Basic,2,Low,0,0
+63,female,35.2,1,no,southeast,14474.675,married,hypertension,199771.4183347568,Salaried,839,0,Comprehensive,6,Low,3,1
+46,male,24.795,3,no,northeast,9500.57305,married,none,103983.54062632151,Self-employed,728,0,Basic,9,Low,4,1
+52,male,36.765,2,no,northwest,26467.09737,married,hypertension,264352.53256742,Salaried,812,0,Critical Illness,7,High,3,1
+35,male,27.1,1,no,southwest,4746.344,married,none,33913.608652132454,Salaried,516,1,Basic,6,Low,1,0
+51,male,24.795,2,yes,northwest,23967.38305,married,respiratory,359344.7433602612,Unemployed,687,1,Critical Illness,8,High,5,1
+44,male,25.365,1,no,northwest,7518.02535,married,none,93291.2384707152,Salaried,847,1,Basic,3,Low,0,1
+21,male,25.745,0,no,northeast,3279.86855,single,none,37649.46488964311,Self-employed,512,1,Basic,1,Low,0,0
+39,female,34.32,5,no,southeast,8596.8278,married,none,61954.19949926403,Salaried,419,1,Basic,7,Low,4,0
+50,female,28.16,3,no,southeast,10702.6424,married,none,88190.40100832448,Salaried,412,1,Comprehensive,6,Low,5,0
+34,female,23.56,0,no,northeast,4992.3764,married,none,40670.99644777625,Salaried,419,0,Basic,2,Low,0,1
+22,female,20.235,0,no,northwest,2527.81865,single,none,21504.793788937004,Salaried,555,0,Basic,7,Low,0,1
+19,female,40.5,0,no,southwest,1759.338,single,hypertension,24723.09469079636,Unemployed,400,0,Basic,8,Low,4,0
+26,male,35.42,0,no,southeast,2322.6218,single,hypertension,26172.53776905248,Salaried,633,0,Basic,1,Low,2,1
+29,male,22.895,0,yes,northeast,16138.76205,single,respiratory,128119.49270292699,Salaried,647,0,Comprehensive,6,High,5,1
+48,male,40.15,0,no,southeast,7804.1605,married,hypertension,74862.19937779478,Self-employed,489,1,Basic,9,Low,3,0
+26,male,29.15,0,no,southeast,2902.9065,single,none,23100.010144832257,Unemployed,419,1,Basic,9,Low,1,0
+45,female,39.995,3,no,northeast,9704.66805,married,hypertension,130703.52120378804,Salaried,834,0,Basic,7,Low,2,1
+36,female,29.92,0,no,southeast,4889.0368,married,none,45804.05037751526,Salaried,413,0,Basic,1,Low,1,1
+54,male,25.46,1,no,northeast,25517.11363,married,none,342546.6592129013,Salaried,817,1,Critical Illness,2,High,3,1
+34,male,21.375,0,no,northeast,4500.33925,married,none,58348.7019497996,Salaried,608,1,Basic,4,Low,0,1
+31,male,25.9,3,yes,southwest,19199.944,married,respiratory,137121.96507307666,Salaried,689,0,Comprehensive,8,High,6,1
+27,female,30.59,1,no,northeast,16796.41194,married,none,132521.98927254393,Self-employed,773,1,Comprehensive,7,High,2,1
+20,male,30.115,0,no,northeast,4915.05985,single,none,50434.824453523426,Salaried,492,0,Basic,2,Low,2,1
+44,female,25.8,1,no,southwest,7624.63,married,none,94606.06364317863,Salaried,793,0,Basic,2,Low,1,1
+43,male,30.115,3,no,northwest,8410.04685,married,none,61482.40787203028,Unemployed,524,1,Basic,10,Low,5,0
+45,female,27.645,1,no,northwest,28340.18885,married,none,324463.17086566705,Salaried,758,0,Critical Illness,8,High,5,1
+34,male,34.675,0,no,northeast,4518.82625,married,none,32743.38533777626,Salaried,505,1,Basic,1,Low,2,0
+24,female,20.52,0,yes,northeast,14571.8908,single,respiratory,129961.17078196615,Self-employed,625,0,Comprehensive,1,Low,6,1
+26,female,19.8,1,no,southwest,3378.91,married,none,47341.55992149756,Salaried,448,0,Basic,8,Low,0,1
+38,female,27.835,2,no,northeast,7144.86265,married,none,76226.51338988858,Unemployed,550,0,Basic,6,Low,0,1
+50,female,31.6,2,no,southwest,10118.424,married,none,148562.3072510084,Salaried,839,0,Comprehensive,2,Low,5,1
+38,male,28.27,1,no,southeast,5484.4673,married,none,28896.3258669528,Salaried,563,1,Basic,3,Low,0,0
+27,female,20.045,3,yes,northwest,16420.49455,married,respiratory,234303.13546469086,Salaried,604,1,Comprehensive,1,High,4,1
+39,female,23.275,3,no,northeast,7986.47525,married,none,44191.29864828504,Salaried,478,1,Basic,3,Low,0,0
+39,female,34.1,3,no,southwest,7418.522,married,none,80174.5928571225,Salaried,559,1,Basic,3,Low,5,0
+63,female,36.85,0,no,southeast,13887.9685,married,hypertension,70352.17725265112,Unemployed,538,0,Comprehensive,6,Low,5,0
+33,female,36.29,3,no,northeast,6551.7501,married,hypertension,35005.197896990096,Salaried,592,0,Basic,2,Low,3,0
+36,female,26.885,0,no,northwest,5267.81815,married,none,50191.194288756895,Salaried,457,0,Basic,7,Low,0,1
+30,male,22.99,2,yes,northwest,17361.7661,married,respiratory,141347.3795355774,Salaried,748,0,Comprehensive,2,High,5,1
+24,male,32.7,0,yes,southwest,34472.841,single,respiratory,197360.10544644948,Salaried,501,1,Critical Illness,6,High,4,0
+24,male,25.8,0,no,southwest,1972.95,single,none,14208.951647710079,Salaried,533,1,Basic,4,Low,1,0
+48,male,29.6,0,no,southwest,21232.18226,married,none,164540.34916026125,Self-employed,696,1,Critical Illness,9,High,2,1
+47,male,19.19,1,no,northeast,8627.5411,married,none,84987.17368631595,Salaried,449,1,Basic,2,Low,5,0
+29,male,31.73,0,no,northwest,4433.3877,single,none,38414.62882126233,Unemployed,504,1,Basic,1,Low,5,0
+28,male,29.26,0,no,northeast,4438.2634,single,none,40162.1070464655,Unemployed,607,1,Basic,2,Low,0,1
+47,male,28.215,3,yes,northwest,24915.22085,married,respiratory,328211.2974120325,Salaried,559,0,Critical Illness,7,High,5,0
+25,male,24.985,0,no,northeast,23241.47453,single,none,268538.14494862227,Salaried,830,1,Critical Illness,8,High,1,1
+51,male,27.74,1,no,northeast,9957.7216,married,none,142652.20650512862,Salaried,669,0,Basic,10,Low,4,1
+48,female,22.8,0,no,southwest,8269.044,married,none,114678.67373276089,Unemployed,843,0,Basic,4,Low,4,1
+43,male,20.13,2,yes,southeast,18767.7377,married,respiratory,270504.0425373742,Salaried,730,0,Comprehensive,6,High,3,1
+61,female,33.33,4,no,southeast,36580.28216,married,none,239137.58482737193,Salaried,732,0,Critical Illness,9,High,4,1
+48,male,32.3,1,no,northwest,8765.249,married,none,67211.75286648539,Salaried,650,1,Basic,9,Low,2,1
+38,female,27.6,0,no,southwest,5383.536,married,none,57929.06304069423,Salaried,609,0,Basic,3,Low,1,1
+59,male,25.46,0,no,northwest,12124.9924,married,none,118294.3100011839,Salaried,735,0,Comprehensive,4,Low,2,1
+19,female,24.605,0,no,northwest,2709.24395,single,none,30223.90937438756,Salaried,519,1,Basic,1,Low,1,0
+26,female,34.2,2,no,southwest,3987.926,married,none,43865.82679443348,Salaried,561,1,Basic,9,Low,5,0
+54,female,35.815,3,no,northwest,12495.29085,married,hypertension,98842.7327383774,Salaried,663,0,Comprehensive,9,Low,3,1
+21,female,32.68,0,no,northwest,26018.95052,single,none,188252.31899841037,Salaried,775,0,Critical Illness,4,High,2,1
+51,male,37.0,0,no,southwest,8798.593,married,hypertension,59136.44032992997,Salaried,588,1,Basic,6,Low,2,0
+22,female,31.02,0,yes,southeast,35595.5898,single,respiratory,263400.54679208755,Unemployed,540,0,Critical Illness,2,High,6,0
+47,male,36.08,1,yes,southeast,42211.1382,married,hypertension,356140.55611947045,Salaried,586,0,Critical Illness,10,High,3,0
+18,male,23.32,0,no,southeast,1711.0268,single,none,12478.989968094367,Salaried,423,1,Basic,6,Low,1,0
+47,female,45.32,1,no,southeast,8569.8618,married,hypertension,62273.5859333981,Self-employed,463,1,Basic,2,Low,5,0
+21,female,34.6,0,no,southwest,2020.177,single,none,14449.293415410211,Salaried,648,1,Basic,10,Low,2,1
+19,male,26.03,0,yes,northwest,16450.8947,single,respiratory,214137.23299768707,Salaried,701,0,Comprehensive,4,High,4,1
+23,male,18.715,0,no,northwest,21595.38229,single,none,258019.48717175442,Salaried,695,0,Critical Illness,4,High,0,1
+54,male,31.6,0,no,southwest,9850.432,married,none,70341.21029794253,Salaried,532,1,Basic,5,Low,3,0
+37,female,17.29,2,no,northeast,6877.9801,married,none,100211.4901707909,Self-employed,702,0,Basic,7,Low,1,1
+46,female,23.655,1,yes,northwest,21677.28345,married,respiratory,194969.17212081165,Self-employed,527,0,Critical Illness,4,High,3,0
+55,female,35.2,0,yes,southeast,44423.803,married,hypertension,285856.2291918797,Salaried,542,0,Critical Illness,4,High,5,0
+30,female,27.93,0,no,northeast,4137.5227,married,none,23081.36689411977,Salaried,632,1,Basic,1,Low,0,1
+18,male,21.565,0,yes,northeast,13747.87235,single,respiratory,133445.24299388315,Unemployed,513,0,Comprehensive,3,Low,5,0
+61,male,38.38,0,no,northwest,12950.0712,married,hypertension,177307.42267493947,Self-employed,780,0,Comprehensive,2,Low,4,1
+54,female,23.0,3,no,southwest,12094.478,married,none,165607.0223242449,Salaried,718,0,Comprehensive,9,Low,2,1
+22,male,37.07,0,yes,southeast,37484.4493,single,hypertension,524882.7474106691,Salaried,530,1,Critical Illness,1,High,4,0
+45,female,30.495,1,yes,northwest,39725.51805,married,respiratory,576508.4987488155,Salaried,641,0,Critical Illness,1,High,6,1
+22,male,28.88,0,no,northeast,2250.8352,single,none,29998.163686158485,Salaried,528,1,Basic,4,Low,0,0
+19,male,27.265,0,no,northwest,22493.65964,single,none,192323.1646805964,Salaried,818,0,Critical Illness,2,High,0,1
+35,female,28.025,0,yes,northwest,20234.85475,married,respiratory,141363.8839692245,Salaried,606,0,Critical Illness,3,High,3,1
+18,male,23.085,0,no,northeast,1704.70015,single,none,9441.722244532757,Salaried,584,1,Basic,7,Low,0,0
+20,male,30.685,0,yes,northeast,33475.81715,single,respiratory,168596.41850575808,Self-employed,597,1,Critical Illness,2,High,3,0
+28,female,25.8,0,no,southwest,3161.454,married,none,24606.753951807405,Self-employed,613,1,Basic,7,Low,1,1
+55,male,35.245,1,no,northeast,11394.06555,married,hypertension,123457.14028573486,Self-employed,810,0,Comprehensive,1,Low,5,1
+43,female,24.7,2,yes,northwest,21880.82,married,respiratory,185030.65095190087,Unemployed,664,1,Critical Illness,10,High,6,1
+43,female,25.08,0,no,northeast,7325.0482,married,none,52786.642058799385,Salaried,408,1,Basic,2,Low,1,0
+22,male,52.58,0,yes,southeast,44501.3982,single,hypertension,322791.54994949145,Self-employed,750,0,Critical Illness,3,High,4,1
+25,female,22.515,0,no,northwest,3594.17085,single,none,35329.1491626772,Salaried,537,0,Basic,8,Low,0,1
+49,male,30.9,0,yes,southwest,39727.614,married,respiratory,246782.93070684277,Salaried,571,1,Critical Illness,6,High,5,0
+44,female,36.955,1,no,northwest,8023.13545,married,hypertension,42134.67795002558,Salaried,467,0,Basic,10,Low,5,0
+64,male,26.41,0,no,northeast,14394.5579,married,none,141743.7332476938,Self-employed,693,0,Comprehensive,2,Low,5,1
+49,male,29.83,1,no,northeast,9288.0267,married,none,118480.37040107125,Salaried,714,1,Basic,8,Low,4,1
+47,male,29.8,3,yes,southwest,25309.489,married,respiratory,339242.92549897934,Unemployed,595,1,Critical Illness,5,High,3,0
+27,female,21.47,0,no,northwest,3353.4703,married,none,40008.11692317399,Salaried,502,0,Basic,9,Low,0,1
+55,male,27.645,0,no,northwest,10594.50155,married,none,63069.620971333934,Salaried,484,1,Comprehensive,8,Low,3,0
+48,female,28.9,0,no,southwest,8277.523,married,none,99626.4972814654,Unemployed,672,1,Basic,3,Low,4,1
+45,female,31.79,0,no,southeast,17929.30337,married,none,229438.71299253858,Salaried,776,0,Comprehensive,3,High,4,1
+24,female,39.49,0,no,southeast,2480.9791,single,hypertension,28139.422605062544,Unemployed,510,1,Basic,8,Low,3,0
+32,male,33.82,1,no,northwest,4462.7218,married,none,42421.09311818025,Unemployed,608,1,Basic,7,Low,4,1
+24,male,32.01,0,no,southeast,1981.5819,single,none,15460.88642373814,Salaried,607,0,Basic,1,Low,2,1
+57,male,27.94,1,no,southeast,11554.2236,married,none,137749.65404823606,Self-employed,655,0,Comprehensive,5,Low,2,1
+59,male,41.14,1,yes,southeast,48970.2476,married,hypertension,255956.40164066615,Salaried,588,1,Critical Illness,3,High,4,0
+36,male,28.595,3,no,northwest,6548.19505,married,none,97137.37475061194,Salaried,685,0,Basic,4,Low,0,1
+29,female,25.6,4,no,southwest,5708.867,married,none,50538.49780423521,Salaried,599,1,Basic,9,Low,0,0
+42,female,25.3,1,no,southwest,7045.499,married,none,98465.06458032217,Self-employed,654,0,Basic,4,Low,1,1
+48,male,37.29,2,no,southeast,8978.1851,married,hypertension,73739.29623285489,Salaried,453,1,Basic,1,Low,5,0
+39,male,42.655,0,no,northeast,5757.41345,married,hypertension,53501.68817416178,Self-employed,638,1,Basic,4,Low,5,1
+63,male,21.66,1,no,northwest,14349.8544,married,none,92007.73231589752,Salaried,795,0,Comprehensive,3,Low,4,1
+54,female,31.9,1,no,southeast,10928.849,married,none,72861.12925395096,Self-employed,452,0,Comprehensive,3,Low,4,0
+37,male,37.07,1,yes,southeast,39871.7043,married,hypertension,569164.0255893427,Salaried,704,0,Critical Illness,3,High,6,1
+63,male,31.445,0,no,northeast,13974.45555,married,none,178385.8191451252,Self-employed,808,0,Comprehensive,3,Low,5,1
+21,male,31.255,0,no,northwest,1909.52745,single,none,17962.885224918202,Self-employed,496,0,Basic,3,Low,4,0
+54,female,28.88,2,no,northeast,12096.6512,married,none,80420.73009300556,Salaried,477,1,Comprehensive,2,Low,3,0
+60,female,18.335,0,no,northeast,13204.28565,married,none,145919.8558472083,Unemployed,824,0,Comprehensive,7,Low,3,1
+32,female,29.59,1,no,southeast,4562.8421,married,none,33211.093848283126,Salaried,626,1,Basic,5,Low,1,1
+47,female,32.0,1,no,southwest,8551.347,married,none,92966.20554225885,Unemployed,730,1,Basic,9,Low,5,1
+21,male,26.03,0,no,northeast,2102.2647,single,none,14616.479253428224,Self-employed,404,1,Basic,10,Low,0,0
+28,male,31.68,0,yes,southeast,34672.1472,single,respiratory,224133.23562098853,Salaried,508,0,Critical Illness,2,High,3,0
+63,male,33.66,3,no,southeast,15161.5344,married,none,198052.16885498352,Self-employed,769,1,Comprehensive,10,High,2,1
+18,male,21.78,0,no,southeast,11884.04858,single,none,168433.7885124639,Salaried,773,0,Comprehensive,3,Low,1,1
+32,male,27.835,1,no,northwest,4454.40265,married,none,42482.54554360955,Self-employed,624,1,Basic,2,Low,0,1
+38,male,19.95,1,no,northwest,5855.9025,married,none,51019.47394502095,Salaried,547,1,Basic,4,Low,1,0
+32,male,31.5,1,no,southwest,4076.497,married,none,57971.62094941211,Unemployed,489,0,Basic,3,Low,5,0
+62,female,30.495,2,no,northwest,15019.76005,married,none,115699.42736764686,Self-employed,738,1,Comprehensive,10,High,4,1
+39,female,18.3,5,yes,southwest,19023.26,married,respiratory,276491.24335007044,Unemployed,710,1,Comprehensive,7,High,5,1
+55,male,28.975,0,no,northeast,10796.35025,married,none,140968.37784217417,Salaried,690,1,Comprehensive,7,Low,2,1
+57,male,31.54,0,no,northwest,11353.2276,married,none,77081.51274268638,Salaried,485,1,Comprehensive,8,Low,5,0
+52,male,47.74,1,no,southeast,9748.9106,married,hypertension,77522.22137171224,Self-employed,626,1,Basic,2,Low,4,1
+56,male,22.1,0,no,southwest,10577.087,married,none,152699.24885091095,Unemployed,767,0,Comprehensive,3,Low,5,1
+47,male,36.19,0,yes,southeast,41676.0811,married,hypertension,453918.73888498876,Self-employed,714,0,Critical Illness,9,High,3,1
+55,female,29.83,0,no,northeast,11286.5387,married,none,135740.64862570193,Salaried,658,0,Comprehensive,2,Low,4,1
+23,male,32.7,0,no,southwest,3591.48,single,none,37849.2300661326,Salaried,556,1,Basic,2,Low,2,0
+22,female,30.4,0,yes,northwest,33907.548,single,respiratory,462073.1575405393,Salaried,525,1,Critical Illness,5,High,3,0
+50,female,33.7,4,no,southwest,11299.343,married,none,132857.65584337898,Salaried,663,1,Comprehensive,6,Low,2,1
+18,female,31.35,0,no,northeast,4561.1885,single,none,52211.89378325061,Salaried,483,1,Basic,3,Low,2,0
+51,female,34.96,2,yes,northeast,44641.1974,married,respiratory,594584.4501370278,Salaried,653,1,Critical Illness,4,High,6,1
+22,male,33.77,0,no,southeast,1674.6323,single,none,13230.261655332166,Self-employed,434,1,Basic,3,Low,3,0
+52,female,30.875,0,no,northeast,23045.56616,married,none,127561.21520870837,Self-employed,744,0,Critical Illness,1,High,5,1
+25,female,33.99,0,no,southeast,3227.1211,single,none,17605.157800956287,Self-employed,411,1,Basic,1,Low,3,0
+33,female,19.095,2,yes,northeast,16776.30405,married,respiratory,113760.234778639,Salaried,711,0,Comprehensive,9,High,6,1
+53,male,28.6,3,no,southwest,11253.421,married,none,112568.92774952545,Self-employed,722,0,Comprehensive,2,Low,4,1
+29,male,38.94,0,no,southeast,3471.4096,single,hypertension,44006.560253185526,Salaried,466,1,Basic,10,Low,5,0
+58,male,36.08,0,no,southeast,11363.2832,married,hypertension,113527.255747401,Self-employed,702,0,Comprehensive,10,Low,4,1
+37,male,29.8,0,no,southwest,20420.60465,married,none,189349.2858101601,Unemployed,675,0,Critical Illness,8,High,0,1
+54,female,31.24,0,no,southeast,10338.9316,married,none,118191.71849100845,Salaried,841,1,Comprehensive,2,Low,4,1
+49,female,29.925,0,no,northwest,8988.15875,married,none,76516.84997075063,Self-employed,403,1,Basic,9,Low,2,0
+50,female,26.22,2,no,northwest,10493.9458,married,none,106083.75305485663,Salaried,841,0,Comprehensive,1,Low,5,1
+26,male,30.0,0,no,southwest,2904.088,single,none,42883.00233182215,Salaried,541,1,Basic,6,Low,5,0
+45,male,20.35,3,no,southeast,8605.3615,married,none,77087.31185100952,Salaried,579,1,Basic,2,Low,4,0
+54,female,32.3,1,no,northeast,11512.405,married,none,103120.42786191677,Unemployed,674,0,Comprehensive,9,Low,2,1
+38,male,38.39,3,yes,southeast,41949.2441,married,hypertension,351481.4554064405,Salaried,587,0,Critical Illness,1,High,6,0
+48,female,25.85,3,yes,southeast,24180.9335,married,respiratory,255482.08353926448,Salaried,503,0,Critical Illness,10,High,3,0
+28,female,26.315,3,no,northwest,5312.16985,married,none,57575.87333449813,Salaried,528,0,Basic,3,Low,1,1
+23,male,24.51,0,no,northeast,2396.0959,single,none,12670.272994152885,Self-employed,636,1,Basic,4,Low,0,1
+55,male,32.67,1,no,southeast,10807.4863,married,none,135639.3012296079,Salaried,760,0,Comprehensive,2,Low,4,1
+41,male,29.64,5,no,northeast,9222.4026,married,none,97331.71693791142,Salaried,739,0,Basic,3,Low,0,1
+25,male,33.33,0,yes,southeast,36124.5737,single,respiratory,391507.47769218654,Self-employed,610,0,Critical Illness,5,High,4,1
+33,male,35.75,1,yes,southeast,38282.7495,married,hypertension,361360.3721294629,Salaried,596,0,Critical Illness,1,High,3,0
+30,female,19.95,3,no,northwest,5693.4305,married,none,51390.428771823885,Salaried,586,1,Basic,2,Low,0,0
+23,female,31.4,0,yes,southwest,34166.273,single,respiratory,252913.01026653926,Salaried,652,1,Critical Illness,6,High,4,1
+46,male,38.17,2,no,southeast,8347.1643,married,hypertension,55253.89013584415,Self-employed,560,1,Basic,3,Low,4,0
+53,female,36.86,3,yes,northwest,46661.4424,married,hypertension,516282.2406605028,Salaried,732,0,Critical Illness,1,High,5,1
+27,female,32.395,1,no,northeast,18903.49141,married,none,174001.76732147683,Salaried,679,1,Comprehensive,2,High,2,1
+23,female,42.75,0,yes,northeast,40904.1995,single,hypertension,419644.5833268732,Self-employed,749,1,Critical Illness,2,High,6,1
+63,female,25.08,0,no,northwest,14254.6082,married,none,173272.11379971594,Self-employed,841,1,Comprehensive,8,Low,5,1
+55,male,29.9,0,no,southwest,10214.636,married,none,117318.21112027385,Unemployed,806,1,Comprehensive,9,Low,5,1
+35,female,35.86,2,no,southeast,5836.5204,married,hypertension,86173.07672309654,Salaried,631,0,Basic,10,Low,2,1
+34,male,32.8,1,no,southwest,14358.36437,married,none,168930.2651291755,Salaried,815,0,Comprehensive,1,Low,3,1
+19,female,18.6,0,no,southwest,1728.897,single,none,15190.584391188831,Salaried,469,1,Basic,7,Low,1,0
+39,female,23.87,5,no,southeast,8582.3023,married,none,58410.42545842022,Salaried,592,1,Basic,6,Low,0,0
+27,male,45.9,0,no,southwest,3693.428,single,hypertension,51844.861484924215,Self-employed,537,1,Basic,8,Low,5,0
+57,male,40.28,0,no,northeast,20709.02034,married,hypertension,206360.7057296008,Salaried,670,0,Critical Illness,2,High,2,1
+52,female,18.335,0,no,northwest,9991.03765,married,none,109237.01879414426,Self-employed,765,0,Basic,1,Low,5,1
+28,male,33.82,0,no,northwest,19673.33573,single,none,243395.57227279476,Unemployed,738,0,Comprehensive,4,High,3,1
+50,female,28.12,3,no,northwest,11085.5868,married,none,56657.676614777345,Salaried,407,1,Comprehensive,10,Low,3,0
+44,female,25.0,1,no,southwest,7623.518,married,none,105813.3952335246,Unemployed,709,0,Basic,4,Low,1,1
+26,female,22.23,0,no,northwest,3176.2877,married,none,43856.62346448372,Salaried,544,1,Basic,10,Low,1,0
+33,male,30.25,0,no,southeast,3704.3545,married,none,55050.55040800401,Self-employed,515,0,Basic,4,Low,5,0
+19,female,32.49,0,yes,northwest,36898.73308,single,respiratory,550148.1957128418,Salaried,589,1,Critical Illness,2,High,6,0
+50,male,37.07,1,no,southeast,9048.0273,married,hypertension,120800.77724195352,Self-employed,699,1,Basic,8,Low,4,1
+41,female,32.6,3,no,southwest,7954.517,married,none,84153.34598256792,Salaried,449,1,Basic,2,Low,5,0
+52,female,24.86,0,no,southeast,27117.99378,married,none,213140.91040082162,Salaried,745,1,Critical Illness,3,High,3,1
+39,male,32.34,2,no,southeast,6338.0756,married,none,60361.482334341024,Salaried,584,1,Basic,9,Low,4,0
+50,male,32.3,2,no,southwest,9630.397,married,none,124613.44062281569,Salaried,721,0,Basic,9,Low,5,1
+52,male,32.775,3,no,northwest,11289.10925,married,none,98187.01392112476,Salaried,805,0,Comprehensive,10,Low,4,1
+60,male,32.8,0,yes,southwest,52590.82939,married,respiratory,599545.7692179006,Salaried,706,0,Critical Illness,9,High,3,1
+20,female,31.92,0,no,northwest,2261.5688,single,none,25789.425168947757,Self-employed,436,0,Basic,1,Low,3,0
+55,male,21.5,1,no,southwest,10791.96,married,none,138667.44115738219,Self-employed,782,0,Comprehensive,9,Low,4,1
+42,male,34.1,0,no,southwest,5979.731,married,none,33899.89993764698,Self-employed,423,1,Basic,6,Low,2,0
+18,female,30.305,0,no,northeast,2203.73595,single,none,13025.365451627811,Salaried,625,1,Basic,2,Low,3,1
+58,female,36.48,0,no,northwest,12235.8392,married,hypertension,131881.76173389706,Salaried,674,0,Comprehensive,8,Low,5,1
+43,female,32.56,3,yes,southeast,40941.2854,married,respiratory,409679.04635638103,Unemployed,596,1,Critical Illness,9,High,5,0
+35,female,35.815,1,no,northwest,5630.45785,married,hypertension,77292.90760339668,Salaried,409,1,Basic,4,Low,2,0
+48,female,27.93,4,no,northwest,11015.1747,married,none,74854.12924925848,Salaried,512,1,Comprehensive,6,Low,4,0
+36,female,22.135,3,no,northeast,7228.21565,married,none,95971.53815818539,Self-employed,782,0,Basic,2,Low,1,1
+19,male,44.88,0,yes,southeast,39722.7462,single,hypertension,427737.9843238033,Self-employed,749,0,Critical Illness,4,High,6,1
+23,female,23.18,0,no,northwest,14426.07385,single,none,210564.0033383793,Salaried,672,0,Comprehensive,1,Low,1,1
+20,female,30.59,0,no,northeast,2459.7201,single,none,14628.192137951273,Salaried,456,0,Basic,4,Low,2,1
+32,female,41.1,0,no,southwest,3989.841,married,hypertension,51712.58893753938,Salaried,440,1,Basic,4,Low,3,0
+43,female,34.58,1,no,northwest,7727.2532,married,none,50971.97880961787,Salaried,432,1,Basic,1,Low,2,0
+34,male,42.13,2,no,southeast,5124.1887,married,hypertension,57583.52616675507,Salaried,457,1,Basic,5,Low,5,0
+30,male,38.83,1,no,southeast,18963.17192,married,hypertension,100676.55913169483,Salaried,661,0,Comprehensive,4,High,4,1
+18,female,28.215,0,no,northeast,2200.83085,single,none,12988.201309695376,Salaried,475,1,Basic,1,Low,0,0
+41,female,28.31,1,no,northwest,7153.5539,married,none,70501.00918920433,Salaried,642,0,Basic,1,Low,1,1
+35,female,26.125,0,no,northeast,5227.98875,married,none,37925.71260553427,Salaried,634,0,Basic,4,Low,1,1
+57,male,40.37,0,no,southeast,10982.5013,married,hypertension,151555.16573330658,Salaried,765,0,Comprehensive,5,Low,4,1
+29,female,24.6,2,no,southwest,4529.477,married,none,54942.515737479334,Salaried,504,0,Basic,1,Low,0,1
+32,male,35.2,2,no,southwest,4670.64,married,hypertension,41573.037213068405,Salaried,503,1,Basic,1,Low,4,0
+37,female,34.105,1,no,northwest,6112.35295,married,none,65311.68796470834,Self-employed,456,0,Basic,1,Low,4,0
+18,male,27.36,0,yes,northeast,17178.6824,single,respiratory,163824.02864247144,Salaried,649,0,Comprehensive,2,High,5,1
+43,female,26.7,2,yes,southwest,22478.6,married,respiratory,253988.3483154944,Salaried,602,0,Critical Illness,6,High,6,1
+56,female,41.91,0,no,southeast,11093.6229,married,hypertension,61355.3127493274,Salaried,400,1,Comprehensive,5,Low,5,0
+38,male,29.26,2,no,northwest,6457.8434,married,none,35995.727396291615,Unemployed,500,1,Basic,1,Low,1,0
+29,male,32.11,0,no,northwest,4433.9159,single,none,28487.45215000789,Salaried,547,1,Basic,1,Low,4,0
+22,female,27.1,0,no,southwest,2154.361,single,none,31507.06716644397,Salaried,607,1,Basic,4,Low,0,1
+52,female,24.13,1,yes,northwest,23887.6627,married,respiratory,303299.3444357744,Salaried,556,0,Critical Illness,7,High,5,0
+40,female,27.4,1,no,southwest,6496.886,married,none,71100.94643858339,Self-employed,612,1,Basic,4,Low,1,1
+23,female,34.865,0,no,northeast,2899.48935,single,none,29691.71429259259,Unemployed,429,1,Basic,8,Low,2,0
+31,male,29.81,0,yes,southeast,19350.3689,married,respiratory,222869.43977715238,Salaried,620,1,Comprehensive,2,High,5,1
+42,female,41.325,1,no,northeast,7650.77375,married,hypertension,56208.07262760889,Salaried,449,0,Basic,6,Low,5,0
+24,female,29.925,0,no,northwest,2850.68375,single,none,18062.935199682102,Self-employed,554,1,Basic,4,Low,1,0
+25,female,30.3,0,no,southwest,2632.992,single,none,21773.68631448835,Salaried,419,1,Basic,8,Low,2,0
+48,female,27.36,1,no,northeast,9447.3824,married,none,139509.88638525526,Salaried,678,1,Basic,6,Low,5,1
+23,female,28.49,0,yes,southeast,18328.2381,single,respiratory,192473.86757465068,Salaried,697,0,Comprehensive,5,High,4,1
+45,male,23.56,2,no,northeast,8603.8234,married,none,63415.18516689972,Salaried,559,0,Basic,8,Low,2,1
+20,male,35.625,0,yes,northwest,37465.34375,single,hypertension,454327.60334074666,Salaried,564,1,Critical Illness,2,High,4,0
+62,female,32.68,0,no,northwest,13844.7972,married,none,185938.29455274728,Salaried,754,0,Comprehensive,5,Low,5,1
+43,female,25.27,1,yes,northeast,21771.3423,married,respiratory,230745.5757118415,Salaried,729,1,Critical Illness,2,High,5,1
+23,female,28.0,0,no,southwest,13126.67745,single,none,106704.22374496274,Salaried,820,0,Comprehensive,1,Low,0,1
+31,female,32.775,2,no,northwest,5327.40025,married,none,49836.697393052986,Salaried,569,1,Basic,9,Low,3,0
+41,female,21.755,1,no,northeast,13725.47184,married,none,156002.44758952636,Salaried,712,0,Comprehensive,5,Low,0,1
+58,female,32.395,1,no,northeast,13019.16105,married,none,75282.76169713722,Salaried,603,0,Comprehensive,6,Low,5,1
+48,female,36.575,0,no,northwest,8671.19125,married,hypertension,92334.32936790021,Salaried,781,1,Basic,5,Low,2,1
+31,female,21.755,0,no,northwest,4134.08245,married,none,41171.29309585026,Salaried,542,1,Basic,1,Low,1,0
+19,female,27.93,0,no,northwest,18838.70366,single,none,241774.41653628985,Salaried,690,1,Comprehensive,4,High,0,1
+19,female,30.02,0,yes,northwest,33307.5508,single,respiratory,271270.50591895904,Self-employed,710,1,Critical Illness,4,High,6,1
+41,male,33.55,0,no,southeast,5699.8375,married,none,61124.08575568938,Salaried,471,1,Basic,8,Low,5,0
+40,male,29.355,1,no,northwest,6393.60345,married,none,49671.31592612593,Unemployed,440,1,Basic,4,Low,1,0
+31,female,25.8,2,no,southwest,4934.705,married,none,62631.41579624637,Salaried,571,1,Basic,1,Low,1,0
+37,male,24.32,2,no,northwest,6198.7518,married,none,74077.51834141972,Salaried,604,1,Basic,2,Low,1,1
+46,male,40.375,2,no,northwest,8733.22925,married,hypertension,100018.72356976412,Salaried,721,0,Basic,5,Low,5,1
+22,male,32.11,0,no,northwest,2055.3249,single,none,28889.156284410365,Salaried,494,1,Basic,6,Low,2,0
+51,male,32.3,1,no,northeast,9964.06,married,none,141327.66017442849,Salaried,808,1,Basic,5,Low,4,1
+18,female,27.28,0,yes,southeast,18223.4512,single,respiratory,236421.48053406048,Self-employed,605,0,Comprehensive,1,High,5,1
+35,male,17.86,1,no,northwest,5116.5004,married,none,58871.22688420052,Salaried,499,1,Basic,7,Low,1,0
+59,female,34.8,2,no,southwest,36910.60803,married,none,512302.62843002815,Salaried,759,0,Critical Illness,7,High,3,1
+36,male,33.4,2,yes,southwest,38415.474,married,respiratory,275463.1024444414,Salaried,596,1,Critical Illness,7,High,6,0
+37,female,25.555,1,yes,northeast,20296.86345,married,respiratory,212390.9500262045,Unemployed,519,1,Critical Illness,4,High,6,0
+59,male,37.1,1,no,southwest,12347.172,married,hypertension,65078.078404415115,Salaried,532,0,Comprehensive,8,Low,3,0
+36,male,30.875,1,no,northwest,5373.36425,married,none,55477.272608467676,Self-employed,515,1,Basic,8,Low,2,0
+39,male,34.1,2,no,southeast,23563.01618,married,none,241199.64522364704,Salaried,840,0,Critical Illness,1,High,2,1
+18,male,21.47,0,no,northeast,1702.4553,single,none,10219.59949844778,Self-employed,434,1,Basic,1,Low,0,0
+52,female,33.3,2,no,southwest,10806.839,married,none,91238.88398808433,Salaried,564,1,Comprehensive,9,Low,2,0
+27,female,31.255,1,no,northwest,3956.07145,married,none,24870.7684819224,Salaried,530,1,Basic,2,Low,2,0
+18,male,39.14,0,no,northeast,12890.05765,single,hypertension,115579.49540430003,Salaried,765,0,Comprehensive,5,Low,5,1
+40,male,25.08,0,no,southeast,5415.6612,married,none,30467.147415133102,Self-employed,455,1,Basic,7,Low,0,0
+29,male,37.29,0,no,southeast,4058.1161,single,hypertension,22365.39439910586,Unemployed,470,1,Basic,5,Low,5,0
+46,female,34.6,1,yes,southwest,41661.602,married,respiratory,379297.52541842643,Salaried,631,0,Critical Illness,10,High,6,1
+38,female,30.21,3,no,northwest,7537.1639,married,none,44122.57790807399,Salaried,442,1,Basic,4,Low,4,0
+30,female,21.945,1,no,northeast,4718.20355,married,none,35401.67840413093,Self-employed,585,0,Basic,8,Low,0,1
+40,male,24.97,2,no,southeast,6593.5083,married,none,81622.88872599417,Unemployed,650,1,Basic,6,Low,0,1
+50,male,25.3,0,no,southeast,8442.667,married,none,58545.97222350847,Salaried,574,1,Basic,10,Low,3,0
+20,female,24.42,0,yes,southeast,26125.67477,single,respiratory,299175.9625902755,Salaried,730,0,Critical Illness,4,High,6,1
+41,male,23.94,1,no,northeast,6858.4796,married,none,50207.6996557923,Salaried,445,1,Basic,7,Low,0,0
+33,female,39.82,1,no,southeast,4795.6568,married,hypertension,29555.253749972868,Salaried,433,1,Basic,3,Low,3,0
+38,male,16.815,2,no,northeast,6640.54485,married,none,53815.01512878597,Salaried,426,1,Basic,1,Low,1,0
+42,male,37.18,2,no,southeast,7162.0122,married,hypertension,37806.58779732568,Salaried,490,1,Basic,5,Low,3,0
+56,male,34.43,0,no,southeast,10594.2257,married,none,63071.10356938553,Salaried,423,1,Comprehensive,7,Low,2,0
+58,male,30.305,0,no,northeast,11938.25595,married,none,143820.6470862704,Salaried,664,1,Comprehensive,10,Low,4,1
+52,male,34.485,3,yes,northwest,60021.39897,married,respiratory,710953.9542456296,Salaried,541,0,Critical Illness,10,High,6,0
+20,female,21.8,0,yes,southwest,20167.33603,single,respiratory,111834.16725198289,Unemployed,673,1,Critical Illness,9,High,3,1
+54,female,24.605,3,no,northwest,12479.70895,married,none,93090.18755685314,Salaried,749,0,Comprehensive,3,Low,5,1
+58,male,23.3,0,no,southwest,11345.519,married,none,141359.14677626037,Salaried,820,1,Comprehensive,6,Low,5,1
+45,female,27.83,2,no,southeast,8515.7587,married,none,50980.21099994393,Salaried,507,1,Basic,10,Low,5,0
+26,male,31.065,0,no,northwest,2699.56835,single,none,40385.95957959816,Self-employed,515,0,Basic,2,Low,3,0
+63,female,21.66,0,no,northeast,14449.8544,married,none,110948.19981237028,Self-employed,831,0,Comprehensive,7,Low,3,1
+58,female,28.215,0,no,northwest,12224.35085,married,none,82337.19704675706,Salaried,491,1,Comprehensive,8,Low,5,0
+37,male,22.705,3,no,northeast,6985.50695,married,none,83914.24746223439,Salaried,501,1,Basic,5,Low,1,0
+25,female,42.13,0,no,southeast,3238.4357,single,hypertension,25121.09439532216,Salaried,582,0,Basic,8,Low,3,0
+52,male,41.8,2,yes,southeast,47269.854,married,hypertension,552541.7872754566,Salaried,535,0,Critical Illness,8,High,5,0
+64,male,36.96,2,yes,southeast,49577.6624,married,hypertension,630902.9230154695,Salaried,563,0,Critical Illness,10,High,6,0
+22,female,21.28,0,no,northwest,4296.2712,single,none,34115.04551023623,Salaried,591,1,Basic,3,Low,0,0
+28,female,33.11,0,no,southeast,3171.6149,married,none,26388.894770712483,Salaried,413,1,Basic,8,Low,4,0
+18,male,33.33,0,no,southeast,1135.9407,single,none,8123.562290868897,Self-employed,616,0,Basic,3,Low,4,1
+28,male,24.3,0,no,southwest,5615.369,single,none,68224.36366563794,Self-employed,613,1,Basic,9,Low,1,1
+45,female,25.7,3,no,southwest,9101.798,married,none,89118.31683780144,Salaried,461,0,Basic,2,Low,5,0
+33,male,29.4,4,no,southwest,6059.173,married,none,42506.84250727897,Unemployed,624,1,Basic,10,Low,0,1
+18,female,39.82,0,no,southeast,1633.9618,single,hypertension,16291.390098675593,Salaried,478,0,Basic,2,Low,5,0
+32,male,33.63,1,yes,northeast,37607.5277,married,respiratory,308992.3137084007,Salaried,647,0,Critical Illness,4,High,6,1
+24,male,29.83,0,yes,northeast,18648.4217,single,respiratory,152237.63438412032,Salaried,713,1,Comprehensive,10,High,6,1
+19,male,19.8,0,no,southwest,1241.565,single,none,17296.064042875492,Salaried,564,1,Basic,2,Low,0,0
+20,male,27.3,0,yes,southwest,16232.847,single,respiratory,154858.5740647556,Salaried,525,0,Comprehensive,2,High,6,0
+40,female,29.3,4,no,southwest,15828.82173,married,none,133228.54213015744,Salaried,757,1,Comprehensive,8,High,1,1
+34,female,27.72,0,no,southeast,4415.1588,married,none,54921.26622446058,Salaried,565,1,Basic,2,Low,0,0
+42,female,37.9,0,no,southwest,6474.013,married,hypertension,42584.74283343463,Unemployed,635,0,Basic,9,Low,5,1
+51,female,36.385,3,no,northwest,11436.73815,married,hypertension,131561.98448188748,Salaried,679,0,Comprehensive,6,Low,5,1
+54,female,27.645,1,no,northwest,11305.93455,married,none,124027.24597976413,Self-employed,657,0,Comprehensive,2,Low,3,1
+55,male,37.715,3,no,northwest,30063.58055,married,hypertension,300429.25651225325,Salaried,745,1,Critical Illness,5,High,4,1
+52,female,23.18,0,no,northeast,10197.7722,married,none,125880.75114637309,Salaried,750,0,Comprehensive,6,Low,2,1
+32,female,20.52,0,no,northeast,4544.2348,married,none,38765.213286121965,Self-employed,586,1,Basic,1,Low,0,0
+28,male,37.1,0,no,southwest,3277.161,single,hypertension,36557.23720338576,Salaried,414,1,Basic,5,Low,2,0
+41,female,28.05,1,no,southeast,6770.1925,married,none,57793.71964937087,Unemployed,641,1,Basic,10,Low,0,1
+43,female,29.9,1,no,southwest,7337.748,married,none,104191.43273133387,Salaried,709,0,Basic,7,Low,1,1
+49,female,33.345,2,no,northeast,10370.91255,married,none,68676.22128232302,Salaried,499,1,Comprehensive,2,Low,3,0
+64,male,23.76,0,yes,southeast,26926.5144,married,respiratory,392475.1607291034,Salaried,700,0,Critical Illness,5,High,3,1
+55,female,30.5,0,no,southwest,10704.47,married,none,130401.91245420428,Salaried,763,1,Comprehensive,8,Low,4,1
+24,male,31.065,0,yes,northeast,34254.05335,single,respiratory,435297.81526366336,Salaried,646,0,Critical Illness,6,High,6,1
+20,female,33.3,0,no,southwest,1880.487,single,none,21381.76651881738,Self-employed,428,1,Basic,1,Low,5,0
+45,male,27.5,3,no,southwest,8615.3,married,none,60133.03759934638,Salaried,428,1,Basic,9,Low,3,0
+26,male,33.915,0,no,northwest,3292.52985,single,none,38786.19992483899,Salaried,489,1,Basic,9,Low,5,0
+25,female,34.485,0,no,northwest,3021.80915,single,none,18414.874256232786,Salaried,576,1,Basic,2,Low,3,0
+43,male,25.52,5,no,southeast,14478.33015,married,none,93608.80303397054,Unemployed,832,0,Comprehensive,8,Low,0,1
+35,male,27.61,1,no,southeast,4747.0529,married,none,64122.13761140009,Self-employed,472,1,Basic,7,Low,0,0
+26,male,27.06,0,yes,southeast,17043.3414,single,respiratory,226853.94031647267,Self-employed,713,0,Comprehensive,3,High,5,1
+57,male,23.7,0,no,southwest,10959.33,married,none,153857.95029001345,Salaried,722,0,Comprehensive,4,Low,5,1
+22,female,30.4,0,no,northeast,2741.948,single,none,21355.547647218642,Salaried,631,1,Basic,1,Low,4,1
+32,female,29.735,0,no,northwest,4357.04365,married,none,59063.6509348408,Self-employed,469,1,Basic,3,Low,0,0
+39,male,29.925,1,yes,northeast,22462.04375,married,respiratory,219529.84911743598,Salaried,731,1,Critical Illness,3,High,4,1
+25,female,26.79,0,no,northwest,4189.1131,single,none,51544.29961387003,Unemployed,573,1,Basic,4,Low,1,0
+48,female,33.33,0,no,southeast,8283.6807,married,none,118541.3163471385,Unemployed,817,0,Basic,3,Low,4,1
+47,female,27.645,2,yes,northwest,24535.69855,married,respiratory,285139.9437587805,Self-employed,521,0,Critical Illness,1,High,5,0
+18,female,21.66,0,yes,northeast,14283.4594,single,respiratory,170009.3247305447,Salaried,612,0,Comprehensive,9,Low,6,1
+18,male,30.03,0,no,southeast,1720.3537,single,none,25481.829844531712,Salaried,563,1,Basic,6,Low,5,0
+61,male,36.3,1,yes,southwest,47403.88,married,hypertension,686612.8447488166,Salaried,718,1,Critical Illness,2,High,6,1
+47,female,24.32,0,no,northeast,8534.6718,married,none,112350.76512664983,Salaried,720,1,Basic,2,Low,3,1
+28,female,17.29,0,no,northeast,3732.6251,married,none,48897.59240882658,Salaried,527,1,Basic,5,Low,1,0
+36,female,25.9,1,no,southwest,5472.449,married,none,69828.95585918792,Salaried,544,0,Basic,6,Low,1,1
+20,male,39.4,0,yes,southwest,38344.566,single,hypertension,436512.1621886688,Salaried,711,0,Critical Illness,1,High,4,1
+44,male,34.32,1,no,southeast,7147.4728,married,none,97970.15284173998,Unemployed,720,0,Basic,10,Low,3,1
+38,female,19.95,2,no,northeast,7133.9025,married,none,74735.4439727135,Salaried,435,0,Basic,9,Low,1,1
+19,male,34.9,0,yes,southwest,34828.654,single,respiratory,444232.82005208416,Salaried,572,0,Critical Illness,10,High,6,0
+21,male,23.21,0,no,southeast,1515.3449,single,none,17572.877901277105,Salaried,517,1,Basic,9,Low,1,0
+46,male,25.745,3,no,northwest,9301.89355,married,none,97025.0236375467,Self-employed,749,0,Basic,10,Low,2,1
+58,male,25.175,0,no,northeast,11931.12525,married,none,97967.87208762365,Salaried,794,0,Comprehensive,9,Low,5,1
+20,male,22.0,0,no,southwest,1964.78,single,none,27687.622630825867,Self-employed,425,1,Basic,5,Low,0,0
+18,male,26.125,0,no,northeast,1708.92575,single,none,25394.610267345528,Salaried,638,1,Basic,6,Low,1,1
+28,female,26.51,2,no,southeast,4340.4409,married,none,48288.98945489932,Salaried,584,1,Basic,10,Low,1,0
+33,male,27.455,2,no,northwest,5261.46945,married,none,28814.662917838315,Salaried,428,1,Basic,3,Low,0,0
+19,female,25.745,0,no,northwest,2710.82855,single,none,28665.69521718365,Unemployed,543,0,Basic,1,Low,0,1
+45,male,30.36,0,yes,southeast,62592.87309,married,respiratory,419055.1797502009,Salaried,543,0,Critical Illness,1,High,3,0
+62,male,30.875,3,yes,northwest,46718.16325,married,respiratory,401506.3643843972,Salaried,599,0,Critical Illness,1,High,4,0
+25,female,20.8,0,no,southwest,3208.787,single,none,24978.448849886656,Salaried,416,0,Basic,1,Low,0,1
+43,male,27.8,0,yes,southwest,37829.7242,married,respiratory,215735.1398076443,Salaried,534,0,Critical Illness,7,High,5,0
+42,male,24.605,2,yes,northeast,21259.37795,married,respiratory,295067.2820151606,Salaried,510,0,Critical Illness,3,High,3,0
+24,female,27.72,0,no,southeast,2464.6188,single,none,28732.162898961386,Salaried,591,0,Basic,5,Low,0,1
+29,female,21.85,0,yes,northeast,16115.3045,married,respiratory,177299.2307445235,Salaried,668,0,Comprehensive,1,High,5,1
+32,male,28.12,4,yes,northwest,21472.4788,married,respiratory,240839.79133405213,Salaried,535,0,Critical Illness,4,High,6,0
+25,female,30.2,0,yes,southwest,33900.653,single,respiratory,361727.82570569584,Self-employed,669,0,Critical Illness,5,High,6,1
+41,male,32.2,2,no,southwest,6875.961,married,none,102204.83846688634,Salaried,686,0,Basic,5,Low,3,1
+42,male,26.315,1,no,northwest,6940.90985,married,none,73261.06461544105,Self-employed,545,1,Basic,10,Low,1,0
+33,female,26.695,0,no,northwest,4571.41305,married,none,52227.5501582633,Salaried,483,1,Basic,3,Low,1,0
+34,male,42.9,1,no,southwest,4536.259,married,hypertension,35164.11495569703,Salaried,539,1,Basic,1,Low,2,0
+19,female,34.7,0,yes,southwest,36397.576,single,respiratory,246156.98979271488,Unemployed,682,0,Critical Illness,2,High,4,1
+30,female,23.655,3,yes,northwest,18765.87545,married,respiratory,173714.5000294074,Self-employed,587,0,Comprehensive,6,High,6,0
+18,male,28.31,0,no,northeast,11272.33139,single,none,139154.38344632983,Salaried,843,0,Comprehensive,9,Low,1,1
+19,female,20.6,0,no,southwest,1731.677,single,none,20746.757431317277,Unemployed,408,0,Basic,2,Low,0,1
+18,male,53.13,0,no,southeast,1163.4627,single,hypertension,12883.58543890252,Salaried,646,1,Basic,4,Low,5,1
+35,male,39.71,4,no,northeast,19496.71917,married,hypertension,222388.06611352542,Salaried,740,0,Comprehensive,1,High,2,1
+39,female,26.315,2,no,northwest,7201.70085,married,none,99424.11521395708,Salaried,718,0,Basic,1,Low,0,1
+31,male,31.065,3,no,northwest,5425.02335,married,none,66273.69611994528,Self-employed,630,0,Basic,3,Low,2,1
+62,male,26.695,0,yes,northeast,28101.33305,married,respiratory,163925.65754186094,Self-employed,692,0,Critical Illness,2,High,6,1
+62,male,38.83,0,no,southeast,12981.3457,married,hypertension,99390.02741634882,Self-employed,783,0,Comprehensive,9,Low,3,1
+42,female,40.37,2,yes,southeast,43896.3763,married,hypertension,655836.0139312284,Unemployed,505,1,Critical Illness,4,High,3,0
+31,male,25.935,1,no,northwest,4239.89265,married,none,37351.46945650468,Salaried,634,0,Basic,1,Low,0,1
+61,male,33.535,0,no,northeast,13143.33665,married,none,143095.6267751335,Self-employed,773,1,Comprehensive,9,Low,3,1
+42,female,32.87,0,no,northeast,7050.0213,married,none,53789.067715929756,Salaried,400,1,Basic,1,Low,5,0
+51,male,30.03,1,no,southeast,9377.9047,married,none,94670.34984040257,Salaried,735,0,Basic,1,Low,3,1
+23,female,24.225,0,no,northeast,22395.74424,single,none,291090.9871961522,Salaried,700,0,Critical Illness,4,High,0,1
+52,male,38.6,2,no,southwest,10325.206,married,hypertension,73281.64391280427,Salaried,647,0,Comprehensive,5,Low,5,1
+57,female,25.74,2,no,southeast,12629.1656,married,none,160549.06079991002,Salaried,711,0,Comprehensive,5,Low,4,1
+23,female,33.4,0,no,southwest,10795.93733,single,none,73417.86125995392,Salaried,503,1,Comprehensive,3,Low,4,0
+52,female,44.7,3,no,southwest,11411.685,married,hypertension,131236.06546462903,Salaried,734,0,Comprehensive,3,Low,4,1
+50,male,30.97,3,no,northwest,10600.5483,married,none,153944.69761113476,Self-employed,812,0,Comprehensive,6,Low,4,1
+18,female,31.92,0,no,northeast,2205.9808,single,none,32257.905019034497,Salaried,454,0,Basic,1,Low,4,0
+18,female,36.85,0,no,southeast,1629.8335,single,hypertension,12556.351511225108,Salaried,480,0,Basic,1,Low,4,0
+21,female,25.8,0,no,southwest,2007.945,single,none,23567.62716648759,Self-employed,447,0,Basic,6,Low,1,1
+61,female,29.07,0,yes,northwest,29141.3603,married,respiratory,173360.78882729093,Salaried,615,0,Critical Illness,1,High,4,1
